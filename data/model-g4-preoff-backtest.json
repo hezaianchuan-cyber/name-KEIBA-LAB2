@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-27T21:52:16.759785+00:00",
+  "generated_at": "2026-11-28T21:41:14.245633+00:00",
   "performance": {
     "stage_seconds": {
       "g1_load_seconds": 0.0,
-      "official_outcomes_load_seconds": 8.471,
-      "snapshots_load_and_supabase_join_seconds": 22.032,
-      "snapshot_outcome_evaluation_seconds": 26.251,
-      "report_aggregation_seconds": 6.93,
-      "total_seconds_before_write": 41.652
+      "official_outcomes_load_seconds": 8.74,
+      "snapshots_load_and_supabase_join_seconds": 22.55,
+      "snapshot_outcome_evaluation_seconds": 26.486,
+      "report_aggregation_seconds": 7.295,
+      "total_seconds_before_write": 42.521
     },
-    "total_seconds": 41.652,
+    "total_seconds": 42.521,
     "optimization": "bisect_right latest-prior model lookup plus single-worker per-day odds retrieval with 20-row JSONB pages and GitHub-archive-primary model snapshots; outputs and selection rules unchanged"
   },
   "feature": "G4_real_preoff_odds_evaluation",
@@ -18,7 +18,7 @@
   "probability_source": "raw per-horse scores saved at capture time, recalibrated with the validated G1 temperature",
   "evaluation_period": [
     "20261103",
-    "20261127"
+    "20261128"
   ],
   "daily_results": [
     {
@@ -4660,15 +4660,206 @@
       },
       "value_rule_bets": 31,
       "note": "One closest-to-post captured pre-off snapshot per race; official result joined after the race."
+    },
+    {
+      "date": "20261128",
+      "unique_races": 34,
+      "model_top": {
+        "races_bet": 34,
+        "hits": 8,
+        "hit_rate_pct": 23.53,
+        "stake_jpy": 3400,
+        "return_jpy": 1570,
+        "profit_jpy": -1830,
+        "roi_pct": 46.18,
+        "roi_95ci": {
+          "method": "race-level bootstrap percentile interval",
+          "replicates": 2000,
+          "roi_95ci": [
+            16.4706,
+            85.0
+          ]
+        }
+      },
+      "market_favorite": {
+        "races_bet": 34,
+        "hits": 13,
+        "hit_rate_pct": 38.24,
+        "stake_jpy": 3400,
+        "return_jpy": 2160,
+        "profit_jpy": -1240,
+        "roi_pct": 63.53,
+        "roi_95ci": {
+          "method": "race-level bootstrap percentile interval",
+          "replicates": 2000,
+          "roi_95ci": [
+            35.2941,
+            96.7647
+          ]
+        }
+      },
+      "fixed_50_50_model_market_blend": {
+        "races_bet": 34,
+        "hits": 11,
+        "hit_rate_pct": 32.35,
+        "stake_jpy": 3400,
+        "return_jpy": 1590,
+        "profit_jpy": -1810,
+        "roi_pct": 46.76,
+        "roi_95ci": {
+          "method": "race-level bootstrap percentile interval",
+          "replicates": 2000,
+          "roi_95ci": [
+            23.5294,
+            71.7647
+          ]
+        }
+      },
+      "blend_candidate_comparison": {
+        "0.00": {
+          "market_probability_weight_pct": 0.0,
+          "races": 34,
+          "top1": {
+            "races_bet": 34,
+            "hits": 8,
+            "hit_rate_pct": 23.53,
+            "stake_jpy": 3400,
+            "return_jpy": 1570,
+            "profit_jpy": -1830,
+            "roi_pct": 46.18,
+            "roi_95ci": {
+              "method": "race-level bootstrap percentile interval",
+              "replicates": 2000,
+              "roi_95ci": [
+                16.4706,
+                85.0
+              ]
+            }
+          },
+          "top3_coverage_hits": 21,
+          "top3_coverage_pct": 61.76
+        },
+        "0.25": {
+          "market_probability_weight_pct": 25.0,
+          "races": 34,
+          "top1": {
+            "races_bet": 34,
+            "hits": 10,
+            "hit_rate_pct": 29.41,
+            "stake_jpy": 3400,
+            "return_jpy": 1480,
+            "profit_jpy": -1920,
+            "roi_pct": 43.53,
+            "roi_95ci": {
+              "method": "race-level bootstrap percentile interval",
+              "replicates": 2000,
+              "roi_95ci": [
+                20.8824,
+                68.2353
+              ]
+            }
+          },
+          "top3_coverage_hits": 23,
+          "top3_coverage_pct": 67.65
+        },
+        "0.50": {
+          "market_probability_weight_pct": 50.0,
+          "races": 34,
+          "top1": {
+            "races_bet": 34,
+            "hits": 11,
+            "hit_rate_pct": 32.35,
+            "stake_jpy": 3400,
+            "return_jpy": 1590,
+            "profit_jpy": -1810,
+            "roi_pct": 46.76,
+            "roi_95ci": {
+              "method": "race-level bootstrap percentile interval",
+              "replicates": 2000,
+              "roi_95ci": [
+                23.5294,
+                71.7647
+              ]
+            }
+          },
+          "top3_coverage_hits": 24,
+          "top3_coverage_pct": 70.59
+        },
+        "0.75": {
+          "market_probability_weight_pct": 75.0,
+          "races": 34,
+          "top1": {
+            "races_bet": 34,
+            "hits": 12,
+            "hit_rate_pct": 35.29,
+            "stake_jpy": 3400,
+            "return_jpy": 1830,
+            "profit_jpy": -1570,
+            "roi_pct": 53.82,
+            "roi_95ci": {
+              "method": "race-level bootstrap percentile interval",
+              "replicates": 2000,
+              "roi_95ci": [
+                29.7059,
+                81.1765
+              ]
+            }
+          },
+          "top3_coverage_hits": 26,
+          "top3_coverage_pct": 76.47
+        },
+        "1.00": {
+          "market_probability_weight_pct": 100.0,
+          "races": 34,
+          "top1": {
+            "races_bet": 34,
+            "hits": 13,
+            "hit_rate_pct": 38.24,
+            "stake_jpy": 3400,
+            "return_jpy": 2160,
+            "profit_jpy": -1240,
+            "roi_pct": 63.53,
+            "roi_95ci": {
+              "method": "race-level bootstrap percentile interval",
+              "replicates": 2000,
+              "roi_95ci": [
+                35.2941,
+                96.7647
+              ]
+            }
+          },
+          "top3_coverage_hits": 23,
+          "top3_coverage_pct": 67.65
+        }
+      },
+      "value_rule": {
+        "races_bet": 34,
+        "hits": 1,
+        "hit_rate_pct": 2.94,
+        "stake_jpy": 3400,
+        "return_jpy": 2780,
+        "profit_jpy": -620,
+        "roi_pct": 81.76,
+        "roi_95ci": {
+          "method": "race-level bootstrap percentile interval",
+          "replicates": 2000,
+          "roi_95ci": [
+            0.0,
+            245.2941
+          ]
+        }
+      },
+      "value_rule_bets": 34,
+      "note": "One closest-to-post captured pre-off snapshot per race; official result joined after the race."
     }
   ],
   "development_period": [
     "20261103",
-    "20261119"
+    "20261120"
   ],
   "holdout_period": [
-    "20261120",
-    "20261127"
+    "20261121",
+    "20261128"
   ],
   "data_source": "KEIBA LAB timestamped official NAR pre-off odds snapshots from five-minute GitHub capture and one-minute Supabase capture; official final odds are not read.",
   "pre_registered_rule": {
@@ -4680,18 +4871,18 @@
     "thresholds": "Fixed before G4 evaluation; no tuning on holdout."
   },
   "diagnostics": {
-    "files": 25,
-    "lines": 1045,
+    "files": 26,
+    "lines": 1081,
     "invalid_json": 0,
     "outside_window": 0,
     "missing_predictions": 0,
     "missing_odds": 0,
     "missing_result": 0,
     "temperature_mismatch": 0,
-    "valid_snapshots": 1039,
+    "valid_snapshots": 1075,
     "supabase_query_rows": 0,
     "supabase_snapshots_joined": 0,
-    "supabase_model_races": 877,
+    "supabase_model_races": 911,
     "supabase_race_key_matches": 0,
     "supabase_no_prior_model": 0,
     "supabase_model_too_old": 0,
@@ -4721,7 +4912,8 @@
       "20261124",
       "20261125",
       "20261126",
-      "20261127"
+      "20261127",
+      "20261128"
     ],
     "supabase_model_key_samples": [
       "佐賀|20261107|1",
@@ -4755,17 +4947,17 @@
     "supabase_common_venues": [],
     "model_snapshot_table_rows": 0,
     "model_snapshot_table_status": "skipped_github_archive_primary",
-    "github_model_snapshot_rows": 1045,
-    "github_model_snapshot_races": 877,
+    "github_model_snapshot_rows": 1081,
+    "github_model_snapshot_races": 911,
     "supabase_model_snapshot_rows": 0,
     "supabase_model_snapshot_races": 0,
-    "github_fallback_only_races": 877,
-    "merged_model_snapshot_rows": 1045,
-    "supabase_odds_days_requested": 25,
+    "github_fallback_only_races": 911,
+    "merged_model_snapshot_rows": 1081,
+    "supabase_odds_days_requested": 26,
     "supabase_odds_fetch_parallelism": 1,
     "supabase_status": "unavailable",
     "supabase_error": "<urlopen error [Errno -2] Name or service not known>",
-    "snapshots_from_github_five_minute": 1045,
+    "snapshots_from_github_five_minute": 1081,
     "snapshots_from_supabase_one_minute": 0,
     "supabase_result_rows": 0,
     "supabase_result_dates": [
@@ -4793,13 +4985,14 @@
       "20261124",
       "20261125",
       "20261126",
-      "20261127"
+      "20261127",
+      "20261128"
     ],
     "supabase_result_errors": [],
-    "official_outcome_races": 5354,
-    "snapshots_with_official_result": 1045,
+    "official_outcome_races": 5342,
+    "snapshots_with_official_result": 1081,
     "snapshots_missing_official_result": 0,
-    "recalibrated_with_g1_temperature": 1039,
+    "recalibrated_with_g1_temperature": 1075,
     "insufficient_odds_coverage": 6
   },
   "time_buckets": {
@@ -4808,210 +5001,210 @@
         8.0,
         15.0
       ],
-      "unique_races_with_snapshot": 133,
-      "development_races": 100,
+      "unique_races_with_snapshot": 137,
+      "development_races": 104,
       "holdout_races": 33,
       "development": {
         "model_top": {
-          "races_bet": 100,
-          "hits": 31,
-          "hit_rate_pct": 31.0,
-          "stake_jpy": 10000,
-          "return_jpy": 7920,
-          "profit_jpy": -2080,
-          "roi_pct": 79.2,
+          "races_bet": 104,
+          "hits": 32,
+          "hit_rate_pct": 30.77,
+          "stake_jpy": 10400,
+          "return_jpy": 8050,
+          "profit_jpy": -2350,
+          "roi_pct": 77.4,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
-              46.6,
-              120.3
+              45.5769,
+              116.0577
             ]
           }
         },
         "market_favorite": {
-          "races_bet": 100,
-          "hits": 43,
-          "hit_rate_pct": 43.0,
-          "stake_jpy": 10000,
-          "return_jpy": 8440,
-          "profit_jpy": -1560,
-          "roi_pct": 84.4,
+          "races_bet": 104,
+          "hits": 46,
+          "hit_rate_pct": 44.23,
+          "stake_jpy": 10400,
+          "return_jpy": 8910,
+          "profit_jpy": -1490,
+          "roi_pct": 85.67,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
-              63.5,
-              106.4
+              64.8077,
+              110.0962
             ]
           }
         },
         "fixed_50_50_model_market_blend": {
-          "races_bet": 100,
-          "hits": 39,
-          "hit_rate_pct": 39.0,
-          "stake_jpy": 10000,
-          "return_jpy": 7210,
-          "profit_jpy": -2790,
-          "roi_pct": 72.1,
+          "races_bet": 104,
+          "hits": 41,
+          "hit_rate_pct": 39.42,
+          "stake_jpy": 10400,
+          "return_jpy": 7510,
+          "profit_jpy": -2890,
+          "roi_pct": 72.21,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
-              52.5,
-              92.3
+              52.8846,
+              92.9808
             ]
           }
         },
         "blend_candidate_comparison": {
           "0.00": {
             "market_probability_weight_pct": 0.0,
-            "races": 100,
+            "races": 104,
             "top1": {
-              "races_bet": 100,
-              "hits": 31,
-              "hit_rate_pct": 31.0,
-              "stake_jpy": 10000,
-              "return_jpy": 7920,
-              "profit_jpy": -2080,
-              "roi_pct": 79.2,
+              "races_bet": 104,
+              "hits": 32,
+              "hit_rate_pct": 30.77,
+              "stake_jpy": 10400,
+              "return_jpy": 8050,
+              "profit_jpy": -2350,
+              "roi_pct": 77.4,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  46.6,
-                  120.3
+                  45.5769,
+                  116.0577
                 ]
               }
             },
-            "top3_coverage_hits": 58,
-            "top3_coverage_pct": 58.0
+            "top3_coverage_hits": 61,
+            "top3_coverage_pct": 58.65
           },
           "0.25": {
             "market_probability_weight_pct": 25.0,
-            "races": 100,
+            "races": 104,
             "top1": {
-              "races_bet": 100,
-              "hits": 33,
-              "hit_rate_pct": 33.0,
-              "stake_jpy": 10000,
-              "return_jpy": 5920,
-              "profit_jpy": -4080,
-              "roi_pct": 59.2,
+              "races_bet": 104,
+              "hits": 34,
+              "hit_rate_pct": 32.69,
+              "stake_jpy": 10400,
+              "return_jpy": 6050,
+              "profit_jpy": -4350,
+              "roi_pct": 58.17,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  41.9,
-                  77.3
+                  40.1923,
+                  76.25
                 ]
               }
             },
-            "top3_coverage_hits": 68,
-            "top3_coverage_pct": 68.0
+            "top3_coverage_hits": 71,
+            "top3_coverage_pct": 68.27
           },
           "0.50": {
             "market_probability_weight_pct": 50.0,
-            "races": 100,
+            "races": 104,
             "top1": {
-              "races_bet": 100,
-              "hits": 39,
-              "hit_rate_pct": 39.0,
-              "stake_jpy": 10000,
-              "return_jpy": 7210,
-              "profit_jpy": -2790,
-              "roi_pct": 72.1,
+              "races_bet": 104,
+              "hits": 41,
+              "hit_rate_pct": 39.42,
+              "stake_jpy": 10400,
+              "return_jpy": 7510,
+              "profit_jpy": -2890,
+              "roi_pct": 72.21,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  52.5,
-                  92.3
+                  52.8846,
+                  92.9808
                 ]
               }
             },
-            "top3_coverage_hits": 74,
-            "top3_coverage_pct": 74.0
+            "top3_coverage_hits": 77,
+            "top3_coverage_pct": 74.04
           },
           "0.75": {
             "market_probability_weight_pct": 75.0,
-            "races": 100,
+            "races": 104,
             "top1": {
-              "races_bet": 100,
-              "hits": 43,
-              "hit_rate_pct": 43.0,
-              "stake_jpy": 10000,
-              "return_jpy": 8450,
-              "profit_jpy": -1550,
-              "roi_pct": 84.5,
+              "races_bet": 104,
+              "hits": 46,
+              "hit_rate_pct": 44.23,
+              "stake_jpy": 10400,
+              "return_jpy": 8920,
+              "profit_jpy": -1480,
+              "roi_pct": 85.77,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  63.4,
-                  106.6
+                  64.9038,
+                  109.4231
                 ]
               }
             },
-            "top3_coverage_hits": 76,
-            "top3_coverage_pct": 76.0
+            "top3_coverage_hits": 79,
+            "top3_coverage_pct": 75.96
           },
           "1.00": {
             "market_probability_weight_pct": 100.0,
-            "races": 100,
+            "races": 104,
             "top1": {
-              "races_bet": 100,
-              "hits": 43,
-              "hit_rate_pct": 43.0,
-              "stake_jpy": 10000,
-              "return_jpy": 8440,
-              "profit_jpy": -1560,
-              "roi_pct": 84.4,
+              "races_bet": 104,
+              "hits": 46,
+              "hit_rate_pct": 44.23,
+              "stake_jpy": 10400,
+              "return_jpy": 8910,
+              "profit_jpy": -1490,
+              "roi_pct": 85.67,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  63.5,
-                  106.4
+                  64.8077,
+                  110.0962
                 ]
               }
             },
-            "top3_coverage_hits": 78,
-            "top3_coverage_pct": 78.0
+            "top3_coverage_hits": 81,
+            "top3_coverage_pct": 77.88
           }
         },
         "rank_disagreement": {
           "model_ranks_5plus_above_market": {
-            "horses": 41,
-            "races": 30,
+            "horses": 43,
+            "races": 32,
             "winners": 2,
-            "horse_level_win_rate_pct": 4.88
+            "horse_level_win_rate_pct": 4.65
           },
           "market_ranks_5plus_above_model": {
-            "horses": 60,
-            "races": 42,
+            "horses": 62,
+            "races": 44,
             "winners": 9,
-            "horse_level_win_rate_pct": 15.0
+            "horse_level_win_rate_pct": 14.52
           }
         },
         "value_rule": {
-          "races_bet": 99,
-          "hits": 4,
-          "hit_rate_pct": 4.04,
-          "stake_jpy": 9900,
-          "return_jpy": 9960,
-          "profit_jpy": 60,
-          "roi_pct": 100.61,
+          "races_bet": 103,
+          "hits": 5,
+          "hit_rate_pct": 4.85,
+          "stake_jpy": 10300,
+          "return_jpy": 16640,
+          "profit_jpy": 6340,
+          "roi_pct": 161.55,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
-              6.5657,
-              256.9697
+              12.6214,
+              366.699
             ]
           }
         },
-        "value_rule_skip_rate_pct": 1.0
+        "value_rule_skip_rate_pct": 0.96
       },
       "holdout": {
         "model_top": {
@@ -5027,41 +5220,41 @@
             "replicates": 2000,
             "roi_95ci": [
               34.2424,
-              132.4242
+              131.8182
             ]
           }
         },
         "market_favorite": {
           "races_bet": 33,
-          "hits": 19,
-          "hit_rate_pct": 57.58,
+          "hits": 17,
+          "hit_rate_pct": 51.52,
           "stake_jpy": 3300,
-          "return_jpy": 2970,
-          "profit_jpy": -330,
-          "roi_pct": 90.0,
+          "return_jpy": 2630,
+          "profit_jpy": -670,
+          "roi_pct": 79.7,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
-              61.5152,
-              120.0
+              51.5152,
+              109.0909
             ]
           }
         },
         "fixed_50_50_model_market_blend": {
           "races_bet": 33,
-          "hits": 18,
-          "hit_rate_pct": 54.55,
+          "hits": 17,
+          "hit_rate_pct": 51.52,
           "stake_jpy": 3300,
-          "return_jpy": 2800,
-          "profit_jpy": -500,
-          "roi_pct": 84.85,
+          "return_jpy": 2630,
+          "profit_jpy": -670,
+          "roi_pct": 79.7,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
-              57.5758,
-              114.5455
+              51.5152,
+              109.0909
             ]
           }
         },
@@ -5082,7 +5275,7 @@
                 "replicates": 2000,
                 "roi_95ci": [
                   34.2424,
-                  132.4242
+                  131.8182
                 ]
               }
             },
@@ -5104,8 +5297,8 @@
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  55.1515,
-                  157.2727
+                  54.8485,
+                  153.0303
                 ]
               }
             },
@@ -5117,41 +5310,41 @@
             "races": 33,
             "top1": {
               "races_bet": 33,
-              "hits": 18,
-              "hit_rate_pct": 54.55,
+              "hits": 17,
+              "hit_rate_pct": 51.52,
               "stake_jpy": 3300,
-              "return_jpy": 2800,
-              "profit_jpy": -500,
-              "roi_pct": 84.85,
+              "return_jpy": 2630,
+              "profit_jpy": -670,
+              "roi_pct": 79.7,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  57.5758,
-                  114.5455
+                  51.5152,
+                  109.0909
                 ]
               }
             },
-            "top3_coverage_hits": 27,
-            "top3_coverage_pct": 81.82
+            "top3_coverage_hits": 26,
+            "top3_coverage_pct": 78.79
           },
           "0.75": {
             "market_probability_weight_pct": 75.0,
             "races": 33,
             "top1": {
               "races_bet": 33,
-              "hits": 19,
-              "hit_rate_pct": 57.58,
+              "hits": 17,
+              "hit_rate_pct": 51.52,
               "stake_jpy": 3300,
-              "return_jpy": 2970,
-              "profit_jpy": -330,
-              "roi_pct": 90.0,
+              "return_jpy": 2630,
+              "profit_jpy": -670,
+              "roi_pct": 79.7,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  61.5152,
-                  120.0
+                  51.5152,
+                  109.0909
                 ]
               }
             },
@@ -5163,18 +5356,18 @@
             "races": 33,
             "top1": {
               "races_bet": 33,
-              "hits": 19,
-              "hit_rate_pct": 57.58,
+              "hits": 17,
+              "hit_rate_pct": 51.52,
               "stake_jpy": 3300,
-              "return_jpy": 2970,
-              "profit_jpy": -330,
-              "roi_pct": 90.0,
+              "return_jpy": 2630,
+              "profit_jpy": -670,
+              "roi_pct": 79.7,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  61.5152,
-                  120.0
+                  51.5152,
+                  109.0909
                 ]
               }
             },
@@ -5184,32 +5377,32 @@
         },
         "rank_disagreement": {
           "model_ranks_5plus_above_market": {
-            "horses": 19,
-            "races": 14,
+            "horses": 18,
+            "races": 13,
             "winners": 0,
             "horse_level_win_rate_pct": 0.0
           },
           "market_ranks_5plus_above_model": {
-            "horses": 20,
-            "races": 15,
-            "winners": 4,
-            "horse_level_win_rate_pct": 20.0
+            "horses": 21,
+            "races": 16,
+            "winners": 5,
+            "horse_level_win_rate_pct": 23.81
           }
         },
         "value_rule": {
           "races_bet": 33,
-          "hits": 1,
-          "hit_rate_pct": 3.03,
+          "hits": 0,
+          "hit_rate_pct": 0.0,
           "stake_jpy": 3300,
-          "return_jpy": 6680,
-          "profit_jpy": 3380,
-          "roi_pct": 202.42,
+          "return_jpy": 0,
+          "profit_jpy": -3300,
+          "roi_pct": 0.0,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
               0.0,
-              607.2727
+              0.0
             ]
           }
         },
@@ -5221,206 +5414,206 @@
         4.0,
         8.0
       ],
-      "unique_races_with_snapshot": 80,
-      "development_races": 56,
-      "holdout_races": 24,
+      "unique_races_with_snapshot": 81,
+      "development_races": 60,
+      "holdout_races": 21,
       "development": {
         "model_top": {
-          "races_bet": 56,
-          "hits": 13,
-          "hit_rate_pct": 23.21,
-          "stake_jpy": 5600,
-          "return_jpy": 2710,
-          "profit_jpy": -2890,
-          "roi_pct": 48.39,
+          "races_bet": 60,
+          "hits": 16,
+          "hit_rate_pct": 26.67,
+          "stake_jpy": 6000,
+          "return_jpy": 3280,
+          "profit_jpy": -2720,
+          "roi_pct": 54.67,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
-              22.1429,
-              80.7143
+              28.5,
+              87.0
             ]
           }
         },
         "market_favorite": {
-          "races_bet": 56,
-          "hits": 25,
-          "hit_rate_pct": 44.64,
-          "stake_jpy": 5600,
-          "return_jpy": 4460,
-          "profit_jpy": -1140,
-          "roi_pct": 79.64,
+          "races_bet": 60,
+          "hits": 28,
+          "hit_rate_pct": 46.67,
+          "stake_jpy": 6000,
+          "return_jpy": 5030,
+          "profit_jpy": -970,
+          "roi_pct": 83.83,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
-              54.4643,
-              108.3929
+              58.8333,
+              112.3333
             ]
           }
         },
         "fixed_50_50_model_market_blend": {
-          "races_bet": 56,
-          "hits": 22,
-          "hit_rate_pct": 39.29,
-          "stake_jpy": 5600,
-          "return_jpy": 3910,
-          "profit_jpy": -1690,
-          "roi_pct": 69.82,
+          "races_bet": 60,
+          "hits": 25,
+          "hit_rate_pct": 41.67,
+          "stake_jpy": 6000,
+          "return_jpy": 4480,
+          "profit_jpy": -1520,
+          "roi_pct": 74.67,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
-              45.1786,
-              97.6786
+              49.6667,
+              102.5
             ]
           }
         },
         "blend_candidate_comparison": {
           "0.00": {
             "market_probability_weight_pct": 0.0,
-            "races": 56,
+            "races": 60,
             "top1": {
-              "races_bet": 56,
-              "hits": 13,
-              "hit_rate_pct": 23.21,
-              "stake_jpy": 5600,
-              "return_jpy": 2710,
-              "profit_jpy": -2890,
-              "roi_pct": 48.39,
+              "races_bet": 60,
+              "hits": 16,
+              "hit_rate_pct": 26.67,
+              "stake_jpy": 6000,
+              "return_jpy": 3280,
+              "profit_jpy": -2720,
+              "roi_pct": 54.67,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  22.1429,
-                  80.7143
+                  28.5,
+                  87.0
                 ]
               }
             },
-            "top3_coverage_hits": 33,
-            "top3_coverage_pct": 58.93
+            "top3_coverage_hits": 37,
+            "top3_coverage_pct": 61.67
           },
           "0.25": {
             "market_probability_weight_pct": 25.0,
-            "races": 56,
+            "races": 60,
             "top1": {
-              "races_bet": 56,
-              "hits": 18,
-              "hit_rate_pct": 32.14,
-              "stake_jpy": 5600,
-              "return_jpy": 2720,
-              "profit_jpy": -2880,
-              "roi_pct": 48.57,
+              "races_bet": 60,
+              "hits": 21,
+              "hit_rate_pct": 35.0,
+              "stake_jpy": 6000,
+              "return_jpy": 3290,
+              "profit_jpy": -2710,
+              "roi_pct": 54.83,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  30.1786,
-                  68.75
+                  35.0,
+                  76.6667
                 ]
               }
             },
-            "top3_coverage_hits": 40,
-            "top3_coverage_pct": 71.43
+            "top3_coverage_hits": 44,
+            "top3_coverage_pct": 73.33
           },
           "0.50": {
             "market_probability_weight_pct": 50.0,
-            "races": 56,
+            "races": 60,
             "top1": {
-              "races_bet": 56,
-              "hits": 22,
-              "hit_rate_pct": 39.29,
-              "stake_jpy": 5600,
-              "return_jpy": 3910,
-              "profit_jpy": -1690,
-              "roi_pct": 69.82,
+              "races_bet": 60,
+              "hits": 25,
+              "hit_rate_pct": 41.67,
+              "stake_jpy": 6000,
+              "return_jpy": 4480,
+              "profit_jpy": -1520,
+              "roi_pct": 74.67,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  45.1786,
-                  97.6786
+                  49.6667,
+                  102.5
                 ]
               }
             },
-            "top3_coverage_hits": 40,
-            "top3_coverage_pct": 71.43
+            "top3_coverage_hits": 44,
+            "top3_coverage_pct": 73.33
           },
           "0.75": {
             "market_probability_weight_pct": 75.0,
-            "races": 56,
+            "races": 60,
             "top1": {
-              "races_bet": 56,
-              "hits": 25,
-              "hit_rate_pct": 44.64,
-              "stake_jpy": 5600,
-              "return_jpy": 4460,
-              "profit_jpy": -1140,
-              "roi_pct": 79.64,
+              "races_bet": 60,
+              "hits": 28,
+              "hit_rate_pct": 46.67,
+              "stake_jpy": 6000,
+              "return_jpy": 5030,
+              "profit_jpy": -970,
+              "roi_pct": 83.83,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  54.4643,
-                  108.3929
+                  58.8333,
+                  112.3333
                 ]
               }
             },
-            "top3_coverage_hits": 38,
-            "top3_coverage_pct": 67.86
+            "top3_coverage_hits": 42,
+            "top3_coverage_pct": 70.0
           },
           "1.00": {
             "market_probability_weight_pct": 100.0,
-            "races": 56,
+            "races": 60,
             "top1": {
-              "races_bet": 56,
-              "hits": 25,
-              "hit_rate_pct": 44.64,
-              "stake_jpy": 5600,
-              "return_jpy": 4460,
-              "profit_jpy": -1140,
-              "roi_pct": 79.64,
+              "races_bet": 60,
+              "hits": 28,
+              "hit_rate_pct": 46.67,
+              "stake_jpy": 6000,
+              "return_jpy": 5030,
+              "profit_jpy": -970,
+              "roi_pct": 83.83,
               "roi_95ci": {
                 "method": "race-level bootstrap percentile interval",
                 "replicates": 2000,
                 "roi_95ci": [
-                  54.4643,
-                  108.3929
+                  58.8333,
+                  112.3333
                 ]
               }
             },
-            "top3_coverage_hits": 38,
-            "top3_coverage_pct": 67.86
+            "top3_coverage_hits": 42,
+            "top3_coverage_pct": 70.0
           }
         },
         "rank_disagreement": {
           "model_ranks_5plus_above_market": {
-            "horses": 17,
-            "races": 15,
+            "horses": 19,
+            "races": 17,
             "winners": 0,
             "horse_level_win_rate_pct": 0.0
           },
           "market_ranks_5plus_above_model": {
-            "horses": 23,
-            "races": 20,
+            "horses": 24,
+            "races": 21,
             "winners": 3,
-            "horse_level_win_rate_pct": 13.04
+            "horse_level_win_rate_pct": 12.5
           }
         },
         "value_rule": {
-          "races_bet": 56,
+          "races_bet": 60,
           "hits": 1,
-          "hit_rate_pct": 1.79,
-          "stake_jpy": 5600,
+          "hit_rate_pct": 1.67,
+          "stake_jpy": 6000,
           "return_jpy": 400,
-          "profit_jpy": -5200,
-          "roi_pct": 7.14,
+          "profit_jpy": -5600,
+          "roi_pct": 6.67,
           "roi_95ci": {
             "method": "race-level bootstrap percentile interval",
             "replicates": 2000,
             "roi_95ci": [
               0.0,
-              21.4286
+              20.0
             ]
           }
         },
@@ -5428,13 +5621,13 @@
       },
       "holdout": {
         "model_top": {
-          "races_bet": 24,
-          "hits": 11,
-          "hit_rate_pct": 45.83,
-          "stake_jpy": 2400,
-          "return_jpy": 2100,
-          "profit_jpy": -300,
-          "roi_pct": 87.5,
+          "races_bet": 21,
+          "hits": 8,
+          "hit_rate_pct": 38.1,
+          "stake_jpy": 2100,
+          "return_jpy": 1530,
+          "profit_jpy": -570,
+          "roi_pct": 72.86,
           "roi_95ci": {
             "method": "race-level bootstrap",
             "replicates": 0,
@@ -5442,13 +5635,13 @@
           }
         },
         "market_favorite": {
-          "races_bet": 24,
-          "hits": 13,
-          "hit_rate_pct": 54.17,
-          "stake_jpy": 2400,
-          "return_jpy": 2450,
-          "profit_jpy": 50,
-          "roi_pct": 102.08,
+          "races_bet": 21,
+          "hits": 10,
+          "hit_rate_pct": 47.62,
+          "stake_jpy": 2100,
+          "return_jpy": 1880,
+          "profit_jpy": -220,
+          "roi_pct": 89.52,
           "roi_95ci": {
             "method": "race-level bootstrap",
             "replicates": 0,
@@ -5456,13 +5649,13 @@
           }
         },
         "fixed_50_50_model_market_blend": {
-          "races_bet": 24,
-          "hits": 13,
-          "hit_rate_pct": 54.17,
-          "stake_jpy": 2400,
-          "return_jpy": 2410,
-          "profit_jpy": 10,
-          "roi_pct": 100.42,
+          "races_bet": 21,
+          "hits": 10,
+          "hit_rate_pct": 47.62,
+          "stake_jpy": 2100,
+          "return_jpy": 1840,
+          "profit_jpy": -260,
+          "roi_pct": 87.62,
           "roi_95ci": {
             "method": "race-level bootstrap",
             "replicates": 0,
@@ -5472,126 +5665,126 @@
         "blend_candidate_comparison": {
           "0.00": {
             "market_probability_weight_pct": 0.0,
-            "races": 24,
+            "races": 21,
             "top1": {
-              "races_bet": 24,
-              "hits": 11,
-              "hit_rate_pct": 45.83,
-              "stake_jpy": 2400,
-              "return_jpy": 2100,
-              "profit_jpy": -300,
-              "roi_pct": 87.5,
+              "races_bet": 21,
+              "hits": 8,
+              "hit_rate_pct": 38.1,
+              "stake_jpy": 2100,
+              "return_jpy": 1530,
+              "profit_jpy": -570,
+              "roi_pct": 72.86,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 18,
-            "top3_coverage_pct": 75.0
+            "top3_coverage_hits": 15,
+            "top3_coverage_pct": 71.43
           },
           "0.25": {
             "market_probability_weight_pct": 25.0,
-            "races": 24,
+            "races": 21,
             "top1": {
-              "races_bet": 24,
-              "hits": 13,
-              "hit_rate_pct": 54.17,
-              "stake_jpy": 2400,
-              "return_jpy": 2410,
-              "profit_jpy": 10,
-              "roi_pct": 100.42,
+              "races_bet": 21,
+              "hits": 10,
+              "hit_rate_pct": 47.62,
+              "stake_jpy": 2100,
+              "return_jpy": 1840,
+              "profit_jpy": -260,
+              "roi_pct": 87.62,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 19,
-            "top3_coverage_pct": 79.17
+            "top3_coverage_hits": 16,
+            "top3_coverage_pct": 76.19
           },
           "0.50": {
             "market_probability_weight_pct": 50.0,
-            "races": 24,
+            "races": 21,
             "top1": {
-              "races_bet": 24,
-              "hits": 13,
-              "hit_rate_pct": 54.17,
-              "stake_jpy": 2400,
-              "return_jpy": 2410,
-              "profit_jpy": 10,
-              "roi_pct": 100.42,
+              "races_bet": 21,
+              "hits": 10,
+              "hit_rate_pct": 47.62,
+              "stake_jpy": 2100,
+              "return_jpy": 1840,
+              "profit_jpy": -260,
+              "roi_pct": 87.62,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 20,
-            "top3_coverage_pct": 83.33
+            "top3_coverage_hits": 17,
+            "top3_coverage_pct": 80.95
           },
           "0.75": {
             "market_probability_weight_pct": 75.0,
-            "races": 24,
+            "races": 21,
             "top1": {
-              "races_bet": 24,
-              "hits": 13,
-              "hit_rate_pct": 54.17,
-              "stake_jpy": 2400,
-              "return_jpy": 2450,
-              "profit_jpy": 50,
-              "roi_pct": 102.08,
+              "races_bet": 21,
+              "hits": 10,
+              "hit_rate_pct": 47.62,
+              "stake_jpy": 2100,
+              "return_jpy": 1880,
+              "profit_jpy": -220,
+              "roi_pct": 89.52,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 20,
-            "top3_coverage_pct": 83.33
+            "top3_coverage_hits": 17,
+            "top3_coverage_pct": 80.95
           },
           "1.00": {
             "market_probability_weight_pct": 100.0,
-            "races": 24,
+            "races": 21,
             "top1": {
-              "races_bet": 24,
-              "hits": 13,
-              "hit_rate_pct": 54.17,
-              "stake_jpy": 2400,
-              "return_jpy": 2450,
-              "profit_jpy": 50,
-              "roi_pct": 102.08,
+              "races_bet": 21,
+              "hits": 10,
+              "hit_rate_pct": 47.62,
+              "stake_jpy": 2100,
+              "return_jpy": 1880,
+              "profit_jpy": -220,
+              "roi_pct": 89.52,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 20,
-            "top3_coverage_pct": 83.33
+            "top3_coverage_hits": 17,
+            "top3_coverage_pct": 80.95
           }
         },
         "rank_disagreement": {
           "model_ranks_5plus_above_market": {
-            "horses": 10,
-            "races": 10,
+            "horses": 8,
+            "races": 8,
             "winners": 0,
             "horse_level_win_rate_pct": 0.0
           },
           "market_ranks_5plus_above_model": {
-            "horses": 10,
-            "races": 8,
+            "horses": 9,
+            "races": 7,
             "winners": 1,
-            "horse_level_win_rate_pct": 10.0
+            "horse_level_win_rate_pct": 11.11
           }
         },
         "value_rule": {
-          "races_bet": 24,
+          "races_bet": 21,
           "hits": 0,
           "hit_rate_pct": 0.0,
-          "stake_jpy": 2400,
+          "stake_jpy": 2100,
           "return_jpy": 0,
-          "profit_jpy": -2400,
+          "profit_jpy": -2100,
           "roi_pct": 0.0,
           "roi_95ci": {
             "method": "race-level bootstrap",
@@ -5607,9 +5800,9 @@
         2.0,
         4.0
       ],
-      "unique_races_with_snapshot": 33,
+      "unique_races_with_snapshot": 36,
       "development_races": 24,
-      "holdout_races": 9,
+      "holdout_races": 12,
       "development": {
         "model_top": {
           "races_bet": 24,
@@ -5787,13 +5980,13 @@
       },
       "holdout": {
         "model_top": {
-          "races_bet": 9,
-          "hits": 2,
-          "hit_rate_pct": 22.22,
-          "stake_jpy": 900,
-          "return_jpy": 510,
-          "profit_jpy": -390,
-          "roi_pct": 56.67,
+          "races_bet": 12,
+          "hits": 4,
+          "hit_rate_pct": 33.33,
+          "stake_jpy": 1200,
+          "return_jpy": 1270,
+          "profit_jpy": 70,
+          "roi_pct": 105.83,
           "roi_95ci": {
             "method": "race-level bootstrap",
             "replicates": 0,
@@ -5801,13 +5994,13 @@
           }
         },
         "market_favorite": {
-          "races_bet": 9,
-          "hits": 1,
-          "hit_rate_pct": 11.11,
-          "stake_jpy": 900,
-          "return_jpy": 100,
-          "profit_jpy": -800,
-          "roi_pct": 11.11,
+          "races_bet": 12,
+          "hits": 3,
+          "hit_rate_pct": 25.0,
+          "stake_jpy": 1200,
+          "return_jpy": 430,
+          "profit_jpy": -770,
+          "roi_pct": 35.83,
           "roi_95ci": {
             "method": "race-level bootstrap",
             "replicates": 0,
@@ -5815,13 +6008,13 @@
           }
         },
         "fixed_50_50_model_market_blend": {
-          "races_bet": 9,
-          "hits": 1,
-          "hit_rate_pct": 11.11,
-          "stake_jpy": 900,
-          "return_jpy": 100,
-          "profit_jpy": -800,
-          "roi_pct": 11.11,
+          "races_bet": 12,
+          "hits": 3,
+          "hit_rate_pct": 25.0,
+          "stake_jpy": 1200,
+          "return_jpy": 430,
+          "profit_jpy": -770,
+          "roi_pct": 35.83,
           "roi_95ci": {
             "method": "race-level bootstrap",
             "replicates": 0,
@@ -5831,127 +6024,127 @@
         "blend_candidate_comparison": {
           "0.00": {
             "market_probability_weight_pct": 0.0,
-            "races": 9,
+            "races": 12,
             "top1": {
-              "races_bet": 9,
-              "hits": 2,
-              "hit_rate_pct": 22.22,
-              "stake_jpy": 900,
-              "return_jpy": 510,
-              "profit_jpy": -390,
-              "roi_pct": 56.67,
+              "races_bet": 12,
+              "hits": 4,
+              "hit_rate_pct": 33.33,
+              "stake_jpy": 1200,
+              "return_jpy": 1270,
+              "profit_jpy": 70,
+              "roi_pct": 105.83,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 4,
-            "top3_coverage_pct": 44.44
+            "top3_coverage_hits": 6,
+            "top3_coverage_pct": 50.0
           },
           "0.25": {
             "market_probability_weight_pct": 25.0,
-            "races": 9,
+            "races": 12,
             "top1": {
-              "races_bet": 9,
-              "hits": 1,
-              "hit_rate_pct": 11.11,
-              "stake_jpy": 900,
-              "return_jpy": 100,
-              "profit_jpy": -800,
-              "roi_pct": 11.11,
+              "races_bet": 12,
+              "hits": 3,
+              "hit_rate_pct": 25.0,
+              "stake_jpy": 1200,
+              "return_jpy": 430,
+              "profit_jpy": -770,
+              "roi_pct": 35.83,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 4,
-            "top3_coverage_pct": 44.44
+            "top3_coverage_hits": 7,
+            "top3_coverage_pct": 58.33
           },
           "0.50": {
             "market_probability_weight_pct": 50.0,
-            "races": 9,
+            "races": 12,
             "top1": {
-              "races_bet": 9,
-              "hits": 1,
-              "hit_rate_pct": 11.11,
-              "stake_jpy": 900,
-              "return_jpy": 100,
-              "profit_jpy": -800,
-              "roi_pct": 11.11,
+              "races_bet": 12,
+              "hits": 3,
+              "hit_rate_pct": 25.0,
+              "stake_jpy": 1200,
+              "return_jpy": 430,
+              "profit_jpy": -770,
+              "roi_pct": 35.83,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 4,
-            "top3_coverage_pct": 44.44
+            "top3_coverage_hits": 7,
+            "top3_coverage_pct": 58.33
           },
           "0.75": {
             "market_probability_weight_pct": 75.0,
-            "races": 9,
+            "races": 12,
             "top1": {
-              "races_bet": 9,
-              "hits": 1,
-              "hit_rate_pct": 11.11,
-              "stake_jpy": 900,
-              "return_jpy": 100,
-              "profit_jpy": -800,
-              "roi_pct": 11.11,
+              "races_bet": 12,
+              "hits": 3,
+              "hit_rate_pct": 25.0,
+              "stake_jpy": 1200,
+              "return_jpy": 430,
+              "profit_jpy": -770,
+              "roi_pct": 35.83,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 4,
-            "top3_coverage_pct": 44.44
+            "top3_coverage_hits": 7,
+            "top3_coverage_pct": 58.33
           },
           "1.00": {
             "market_probability_weight_pct": 100.0,
-            "races": 9,
+            "races": 12,
             "top1": {
-              "races_bet": 9,
-              "hits": 1,
-              "hit_rate_pct": 11.11,
-              "stake_jpy": 900,
-              "return_jpy": 100,
-              "profit_jpy": -800,
-              "roi_pct": 11.11,
+              "races_bet": 12,
+              "hits": 3,
+              "hit_rate_pct": 25.0,
+              "stake_jpy": 1200,
+              "return_jpy": 430,
+              "profit_jpy": -770,
+              "roi_pct": 35.83,
               "roi_95ci": {
                 "method": "race-level bootstrap",
                 "replicates": 0,
                 "roi_95ci": null
               }
             },
-            "top3_coverage_hits": 4,
-            "top3_coverage_pct": 44.44
+            "top3_coverage_hits": 7,
+            "top3_coverage_pct": 58.33
           }
         },
         "rank_disagreement": {
           "model_ranks_5plus_above_market": {
-            "horses": 3,
-            "races": 3,
+            "horses": 4,
+            "races": 4,
             "winners": 0,
             "horse_level_win_rate_pct": 0.0
           },
           "market_ranks_5plus_above_model": {
-            "horses": 8,
-            "races": 5,
-            "winners": 0,
-            "horse_level_win_rate_pct": 0.0
+            "horses": 9,
+            "races": 6,
+            "winners": 1,
+            "horse_level_win_rate_pct": 11.11
           }
         },
         "value_rule": {
-          "races_bet": 9,
+          "races_bet": 12,
           "hits": 1,
-          "hit_rate_pct": 11.11,
-          "stake_jpy": 900,
+          "hit_rate_pct": 8.33,
+          "stake_jpy": 1200,
           "return_jpy": 1730,
-          "profit_jpy": 830,
-          "roi_pct": 192.22,
+          "profit_jpy": 530,
+          "roi_pct": 144.17,
           "roi_95ci": {
             "method": "race-level bootstrap",
             "replicates": 0,
@@ -5965,510 +6158,510 @@
   "market_rank_disagreement": {
     "development": {
       "model_ranks_5plus_above_market": {
-        "horses": 295,
-        "races": 233,
+        "horses": 312,
+        "races": 248,
         "winners": 17,
-        "horse_level_win_rate_pct": 5.76
+        "horse_level_win_rate_pct": 5.45
       },
       "market_ranks_5plus_above_model": {
-        "horses": 390,
-        "races": 302,
-        "winners": 40,
-        "horse_level_win_rate_pct": 10.26
+        "horses": 408,
+        "races": 317,
+        "winners": 41,
+        "horse_level_win_rate_pct": 10.05
       }
     },
     "holdout": {
       "model_ranks_5plus_above_market": {
-        "horses": 152,
+        "horses": 154,
         "races": 123,
-        "winners": 1,
-        "horse_level_win_rate_pct": 0.66
+        "winners": 2,
+        "horse_level_win_rate_pct": 1.3
       },
       "market_ranks_5plus_above_model": {
-        "horses": 181,
-        "races": 133,
-        "winners": 21,
-        "horse_level_win_rate_pct": 11.6
+        "horses": 182,
+        "races": 134,
+        "winners": 27,
+        "horse_level_win_rate_pct": 14.84
       }
     }
   },
   "market_edge_conditions": {
     "development": {
       "model_agrees_with_market_favorite": {
-        "races": 269,
-        "model_top1_hit_rate_pct": 46.84,
-        "market_favorite_hit_rate_pct": 46.84,
-        "model_top3_coverage_pct": 73.61,
-        "market_top3_coverage_pct": 81.41,
+        "races": 280,
+        "model_top1_hit_rate_pct": 47.86,
+        "market_favorite_hit_rate_pct": 47.86,
+        "model_top3_coverage_pct": 73.93,
+        "market_top3_coverage_pct": 81.79,
         "blend_top1": {
           "0.25": {
-            "races_bet": 269,
-            "hits": 126,
-            "hit_rate_pct": 46.84,
-            "stake_jpy": 26900,
-            "return_jpy": 20690,
-            "profit_jpy": -6210,
-            "roi_pct": 76.91,
+            "races_bet": 280,
+            "hits": 134,
+            "hit_rate_pct": 47.86,
+            "stake_jpy": 28000,
+            "return_jpy": 21880,
+            "profit_jpy": -6120,
+            "roi_pct": 78.14,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                65.9108,
-                88.4758
+                67.5714,
+                89.1071
               ]
             }
           },
           "0.50": {
-            "races_bet": 269,
-            "hits": 126,
-            "hit_rate_pct": 46.84,
-            "stake_jpy": 26900,
-            "return_jpy": 20690,
-            "profit_jpy": -6210,
-            "roi_pct": 76.91,
+            "races_bet": 280,
+            "hits": 134,
+            "hit_rate_pct": 47.86,
+            "stake_jpy": 28000,
+            "return_jpy": 21880,
+            "profit_jpy": -6120,
+            "roi_pct": 78.14,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                65.9108,
-                88.4758
+                67.5714,
+                89.1071
               ]
             }
           },
           "0.75": {
-            "races_bet": 269,
-            "hits": 126,
-            "hit_rate_pct": 46.84,
-            "stake_jpy": 26900,
-            "return_jpy": 20690,
-            "profit_jpy": -6210,
-            "roi_pct": 76.91,
+            "races_bet": 280,
+            "hits": 134,
+            "hit_rate_pct": 47.86,
+            "stake_jpy": 28000,
+            "return_jpy": 21880,
+            "profit_jpy": -6120,
+            "roi_pct": 78.14,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                65.9108,
-                88.4758
+                67.5714,
+                89.1071
               ]
             }
           }
         }
       },
       "model_disagrees_with_market_favorite": {
-        "races": 332,
-        "model_top1_hit_rate_pct": 14.76,
-        "market_favorite_hit_rate_pct": 36.45,
-        "model_top3_coverage_pct": 54.52,
-        "market_top3_coverage_pct": 67.17,
+        "races": 351,
+        "model_top1_hit_rate_pct": 14.25,
+        "market_favorite_hit_rate_pct": 37.04,
+        "model_top3_coverage_pct": 54.7,
+        "market_top3_coverage_pct": 68.09,
         "blend_top1": {
           "0.25": {
-            "races_bet": 332,
-            "hits": 85,
-            "hit_rate_pct": 25.6,
-            "stake_jpy": 33200,
-            "return_jpy": 19970,
-            "profit_jpy": -13230,
-            "roi_pct": 60.15,
+            "races_bet": 351,
+            "hits": 88,
+            "hit_rate_pct": 25.07,
+            "stake_jpy": 35100,
+            "return_jpy": 20600,
+            "profit_jpy": -14500,
+            "roi_pct": 58.69,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                46.8373,
-                74.247
+                46.0684,
+                72.7066
               ]
             }
           },
           "0.50": {
-            "races_bet": 332,
-            "hits": 110,
-            "hit_rate_pct": 33.13,
-            "stake_jpy": 33200,
-            "return_jpy": 24600,
-            "profit_jpy": -8600,
-            "roi_pct": 74.1,
+            "races_bet": 351,
+            "hits": 117,
+            "hit_rate_pct": 33.33,
+            "stake_jpy": 35100,
+            "return_jpy": 25720,
+            "profit_jpy": -9380,
+            "roi_pct": 73.28,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                61.3253,
-                87.4096
+                61.339,
+                86.1254
               ]
             }
           },
           "0.75": {
-            "races_bet": 332,
-            "hits": 118,
-            "hit_rate_pct": 35.54,
-            "stake_jpy": 33200,
-            "return_jpy": 26950,
-            "profit_jpy": -6250,
-            "roi_pct": 81.17,
+            "races_bet": 351,
+            "hits": 126,
+            "hit_rate_pct": 35.9,
+            "stake_jpy": 35100,
+            "return_jpy": 28240,
+            "profit_jpy": -6860,
+            "roi_pct": 80.46,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                68.012,
-                94.4277
+                67.3219,
+                93.0484
               ]
             }
           }
         }
       },
       "model_top_is_market_rank_1_to_3": {
-        "races": 477,
-        "model_top1_hit_rate_pct": 34.17,
-        "market_favorite_hit_rate_pct": 42.77,
-        "model_top3_coverage_pct": 67.71,
-        "market_top3_coverage_pct": 76.73,
+        "races": 498,
+        "model_top1_hit_rate_pct": 34.54,
+        "market_favorite_hit_rate_pct": 43.98,
+        "model_top3_coverage_pct": 68.27,
+        "market_top3_coverage_pct": 77.31,
         "blend_top1": {
           "0.25": {
-            "races_bet": 477,
-            "hits": 181,
-            "hit_rate_pct": 37.95,
-            "stake_jpy": 47700,
-            "return_jpy": 32660,
-            "profit_jpy": -15040,
-            "roi_pct": 68.47,
+            "races_bet": 498,
+            "hits": 191,
+            "hit_rate_pct": 38.35,
+            "stake_jpy": 49800,
+            "return_jpy": 34320,
+            "profit_jpy": -15480,
+            "roi_pct": 68.92,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                59.2872,
-                77.2537
+                59.9799,
+                78.0321
               ]
             }
           },
           "0.50": {
-            "races_bet": 477,
-            "hits": 202,
-            "hit_rate_pct": 42.35,
-            "stake_jpy": 47700,
-            "return_jpy": 37780,
-            "profit_jpy": -9920,
-            "roi_pct": 79.2,
+            "races_bet": 498,
+            "hits": 215,
+            "hit_rate_pct": 43.17,
+            "stake_jpy": 49800,
+            "return_jpy": 39690,
+            "profit_jpy": -10110,
+            "roi_pct": 79.7,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                69.413,
-                88.6164
+                70.0201,
+                89.4177
               ]
             }
           },
           "0.75": {
-            "races_bet": 477,
-            "hits": 203,
-            "hit_rate_pct": 42.56,
-            "stake_jpy": 47700,
-            "return_jpy": 37500,
-            "profit_jpy": -10200,
-            "roi_pct": 78.62,
+            "races_bet": 498,
+            "hits": 217,
+            "hit_rate_pct": 43.57,
+            "stake_jpy": 49800,
+            "return_jpy": 39580,
+            "profit_jpy": -10220,
+            "roi_pct": 79.48,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                69.1614,
-                87.9874
+                70.0602,
+                88.8956
               ]
             }
           }
         }
       },
       "model_top_is_market_rank_4_to_6": {
-        "races": 86,
-        "model_top1_hit_rate_pct": 10.47,
-        "market_favorite_hit_rate_pct": 39.53,
-        "model_top3_coverage_pct": 47.67,
-        "market_top3_coverage_pct": 66.28,
+        "races": 93,
+        "model_top1_hit_rate_pct": 9.68,
+        "market_favorite_hit_rate_pct": 38.71,
+        "model_top3_coverage_pct": 46.24,
+        "market_top3_coverage_pct": 66.67,
         "blend_top1": {
           "0.25": {
-            "races_bet": 86,
-            "hits": 22,
-            "hit_rate_pct": 25.58,
-            "stake_jpy": 8600,
-            "return_jpy": 5200,
-            "profit_jpy": -3400,
-            "roi_pct": 60.47,
+            "races_bet": 93,
+            "hits": 23,
+            "hit_rate_pct": 24.73,
+            "stake_jpy": 9300,
+            "return_jpy": 5360,
+            "profit_jpy": -3940,
+            "roi_pct": 57.63,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                35.2326,
-                89.7674
+                33.871,
+                83.6559
               ]
             }
           },
           "0.50": {
-            "races_bet": 86,
-            "hits": 24,
-            "hit_rate_pct": 27.91,
-            "stake_jpy": 8600,
-            "return_jpy": 5070,
-            "profit_jpy": -3530,
-            "roi_pct": 58.95,
+            "races_bet": 93,
+            "hits": 26,
+            "hit_rate_pct": 27.96,
+            "stake_jpy": 9300,
+            "return_jpy": 5470,
+            "profit_jpy": -3830,
+            "roi_pct": 58.82,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                37.2093,
-                80.5814
+                39.0323,
+                79.4624
               ]
             }
           },
           "0.75": {
-            "races_bet": 86,
-            "hits": 32,
-            "hit_rate_pct": 37.21,
-            "stake_jpy": 8600,
-            "return_jpy": 7870,
-            "profit_jpy": -730,
-            "roi_pct": 91.51,
+            "races_bet": 93,
+            "hits": 34,
+            "hit_rate_pct": 36.56,
+            "stake_jpy": 9300,
+            "return_jpy": 8270,
+            "profit_jpy": -1030,
+            "roi_pct": 88.92,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                63.3721,
-                121.1628
+                63.0108,
+                116.9892
               ]
             }
           }
         }
       },
       "model_top_is_market_rank_7_plus": {
-        "races": 38,
-        "model_top1_hit_rate_pct": 7.89,
-        "market_favorite_hit_rate_pct": 23.68,
-        "model_top3_coverage_pct": 39.47,
-        "market_top3_coverage_pct": 50.0,
+        "races": 40,
+        "model_top1_hit_rate_pct": 7.5,
+        "market_favorite_hit_rate_pct": 22.5,
+        "model_top3_coverage_pct": 40.0,
+        "market_top3_coverage_pct": 52.5,
         "blend_top1": {
           "0.25": {
-            "races_bet": 38,
+            "races_bet": 40,
             "hits": 8,
-            "hit_rate_pct": 21.05,
-            "stake_jpy": 3800,
+            "hit_rate_pct": 20.0,
+            "stake_jpy": 4000,
             "return_jpy": 2800,
-            "profit_jpy": -1000,
-            "roi_pct": 73.68,
+            "profit_jpy": -1200,
+            "roi_pct": 70.0,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                23.9474,
-                146.5789
+                20.75,
+                135.25
               ]
             }
           },
           "0.50": {
-            "races_bet": 38,
+            "races_bet": 40,
             "hits": 10,
-            "hit_rate_pct": 26.32,
-            "stake_jpy": 3800,
+            "hit_rate_pct": 25.0,
+            "stake_jpy": 4000,
             "return_jpy": 2440,
-            "profit_jpy": -1360,
-            "roi_pct": 64.21,
+            "profit_jpy": -1560,
+            "roi_pct": 61.0,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                29.4737,
-                102.3684
+                27.5,
+                95.75
               ]
             }
           },
           "0.75": {
-            "races_bet": 38,
+            "races_bet": 40,
             "hits": 9,
-            "hit_rate_pct": 23.68,
-            "stake_jpy": 3800,
+            "hit_rate_pct": 22.5,
+            "stake_jpy": 4000,
             "return_jpy": 2270,
-            "profit_jpy": -1530,
-            "roi_pct": 59.74,
+            "profit_jpy": -1730,
+            "roi_pct": 56.75,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                25.0,
-                96.8421
+                24.5,
+                90.0
               ]
             }
           }
         }
       },
       "market_favorite_is_model_rank_1_to_3": {
-        "races": 445,
-        "model_top1_hit_rate_pct": 34.16,
-        "market_favorite_hit_rate_pct": 43.82,
-        "model_top3_coverage_pct": 71.01,
-        "market_top3_coverage_pct": 77.08,
+        "races": 470,
+        "model_top1_hit_rate_pct": 34.26,
+        "market_favorite_hit_rate_pct": 44.68,
+        "model_top3_coverage_pct": 71.49,
+        "market_top3_coverage_pct": 77.66,
         "blend_top1": {
           "0.25": {
-            "races_bet": 445,
-            "hits": 176,
-            "hit_rate_pct": 39.55,
-            "stake_jpy": 44500,
-            "return_jpy": 32010,
-            "profit_jpy": -12490,
-            "roi_pct": 71.93,
+            "races_bet": 470,
+            "hits": 187,
+            "hit_rate_pct": 39.79,
+            "stake_jpy": 47000,
+            "return_jpy": 33830,
+            "profit_jpy": -13170,
+            "roi_pct": 71.98,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                61.6629,
-                82.6966
+                62.1915,
+                82.7234
               ]
             }
           },
           "0.50": {
-            "races_bet": 445,
-            "hits": 190,
-            "hit_rate_pct": 42.7,
-            "stake_jpy": 44500,
-            "return_jpy": 35160,
-            "profit_jpy": -9340,
-            "roi_pct": 79.01,
+            "races_bet": 470,
+            "hits": 204,
+            "hit_rate_pct": 43.4,
+            "stake_jpy": 47000,
+            "return_jpy": 37230,
+            "profit_jpy": -9770,
+            "roi_pct": 79.21,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                69.0787,
-                89.0562
+                70.0,
+                88.2766
               ]
             }
           },
           "0.75": {
-            "races_bet": 445,
-            "hits": 194,
-            "hit_rate_pct": 43.6,
-            "stake_jpy": 44500,
-            "return_jpy": 35790,
-            "profit_jpy": -8710,
-            "roi_pct": 80.43,
+            "races_bet": 470,
+            "hits": 209,
+            "hit_rate_pct": 44.47,
+            "stake_jpy": 47000,
+            "return_jpy": 38030,
+            "profit_jpy": -8970,
+            "roi_pct": 80.91,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                70.427,
-                90.4045
+                71.2553,
+                90.2979
               ]
             }
           }
         }
       },
       "market_favorite_is_model_rank_4_to_6": {
-        "races": 111,
-        "model_top1_hit_rate_pct": 17.12,
-        "market_favorite_hit_rate_pct": 36.94,
-        "model_top3_coverage_pct": 45.05,
-        "market_top3_coverage_pct": 65.77,
+        "races": 112,
+        "model_top1_hit_rate_pct": 16.96,
+        "market_favorite_hit_rate_pct": 37.5,
+        "model_top3_coverage_pct": 44.64,
+        "market_top3_coverage_pct": 66.07,
         "blend_top1": {
           "0.25": {
-            "races_bet": 111,
+            "races_bet": 112,
             "hits": 29,
-            "hit_rate_pct": 26.13,
-            "stake_jpy": 11100,
+            "hit_rate_pct": 25.89,
+            "stake_jpy": 11200,
             "return_jpy": 7290,
-            "profit_jpy": -3810,
-            "roi_pct": 65.68,
+            "profit_jpy": -3910,
+            "roi_pct": 65.09,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                41.8018,
-                91.6216
+                42.0536,
+                90.5357
               ]
             }
           },
           "0.50": {
-            "races_bet": 111,
+            "races_bet": 112,
             "hits": 37,
-            "hit_rate_pct": 33.33,
-            "stake_jpy": 11100,
+            "hit_rate_pct": 33.04,
+            "stake_jpy": 11200,
             "return_jpy": 8040,
-            "profit_jpy": -3060,
-            "roi_pct": 72.43,
+            "profit_jpy": -3160,
+            "roi_pct": 71.79,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                52.3423,
-                95.2252
+                49.9107,
+                93.5714
               ]
             }
           },
           "0.75": {
-            "races_bet": 111,
+            "races_bet": 112,
             "hits": 40,
-            "hit_rate_pct": 36.04,
-            "stake_jpy": 11100,
+            "hit_rate_pct": 35.71,
+            "stake_jpy": 11200,
             "return_jpy": 8930,
-            "profit_jpy": -2170,
-            "roi_pct": 80.45,
+            "profit_jpy": -2270,
+            "roi_pct": 79.73,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                58.3784,
-                103.2432
+                56.9643,
+                102.6786
               ]
             }
           }
         }
       },
       "market_favorite_is_model_rank_7_plus": {
-        "races": 45,
-        "model_top1_hit_rate_pct": 8.89,
-        "market_favorite_hit_rate_pct": 24.44,
-        "model_top3_coverage_pct": 28.89,
-        "market_top3_coverage_pct": 57.78,
+        "races": 49,
+        "model_top1_hit_rate_pct": 8.16,
+        "market_favorite_hit_rate_pct": 24.49,
+        "model_top3_coverage_pct": 26.53,
+        "market_top3_coverage_pct": 59.18,
         "blend_top1": {
           "0.25": {
-            "races_bet": 45,
+            "races_bet": 49,
             "hits": 6,
-            "hit_rate_pct": 13.33,
-            "stake_jpy": 4500,
+            "hit_rate_pct": 12.24,
+            "stake_jpy": 4900,
             "return_jpy": 1360,
-            "profit_jpy": -3140,
-            "roi_pct": 30.22,
+            "profit_jpy": -3540,
+            "roi_pct": 27.76,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                9.7778,
-                56.0
+                7.551,
+                52.449
               ]
             }
           },
           "0.50": {
-            "races_bet": 45,
-            "hits": 9,
-            "hit_rate_pct": 20.0,
-            "stake_jpy": 4500,
-            "return_jpy": 2090,
-            "profit_jpy": -2410,
-            "roi_pct": 46.44,
+            "races_bet": 49,
+            "hits": 10,
+            "hit_rate_pct": 20.41,
+            "stake_jpy": 4900,
+            "return_jpy": 2330,
+            "profit_jpy": -2570,
+            "roi_pct": 47.55,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                19.7778,
-                78.4444
+                20.2041,
+                79.1837
               ]
             }
           },
           "0.75": {
-            "races_bet": 45,
-            "hits": 10,
-            "hit_rate_pct": 22.22,
-            "stake_jpy": 4500,
-            "return_jpy": 2920,
-            "profit_jpy": -1580,
-            "roi_pct": 64.89,
+            "races_bet": 49,
+            "hits": 11,
+            "hit_rate_pct": 22.45,
+            "stake_jpy": 4900,
+            "return_jpy": 3160,
+            "profit_jpy": -1740,
+            "roi_pct": 64.49,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                27.1111,
-                107.1111
+                28.7755,
+                104.2857
               ]
             }
           }
@@ -6477,259 +6670,259 @@
     },
     "holdout": {
       "model_agrees_with_market_favorite": {
-        "races": 119,
-        "model_top1_hit_rate_pct": 55.46,
-        "market_favorite_hit_rate_pct": 55.46,
-        "model_top3_coverage_pct": 73.95,
-        "market_top3_coverage_pct": 84.03,
+        "races": 120,
+        "model_top1_hit_rate_pct": 54.17,
+        "market_favorite_hit_rate_pct": 54.17,
+        "model_top3_coverage_pct": 72.5,
+        "market_top3_coverage_pct": 83.33,
         "blend_top1": {
           "0.25": {
-            "races_bet": 119,
-            "hits": 66,
-            "hit_rate_pct": 55.46,
-            "stake_jpy": 11900,
-            "return_jpy": 11440,
-            "profit_jpy": -460,
-            "roi_pct": 96.13,
+            "races_bet": 120,
+            "hits": 65,
+            "hit_rate_pct": 54.17,
+            "stake_jpy": 12000,
+            "return_jpy": 11280,
+            "profit_jpy": -720,
+            "roi_pct": 94.0,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                75.5462,
-                118.4874
+                74.25,
+                114.8333
               ]
             }
           },
           "0.50": {
-            "races_bet": 119,
-            "hits": 66,
-            "hit_rate_pct": 55.46,
-            "stake_jpy": 11900,
-            "return_jpy": 11440,
-            "profit_jpy": -460,
-            "roi_pct": 96.13,
+            "races_bet": 120,
+            "hits": 65,
+            "hit_rate_pct": 54.17,
+            "stake_jpy": 12000,
+            "return_jpy": 11280,
+            "profit_jpy": -720,
+            "roi_pct": 94.0,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                75.5462,
-                118.4874
+                74.25,
+                114.8333
               ]
             }
           },
           "0.75": {
-            "races_bet": 119,
-            "hits": 66,
-            "hit_rate_pct": 55.46,
-            "stake_jpy": 11900,
-            "return_jpy": 11440,
-            "profit_jpy": -460,
-            "roi_pct": 96.13,
+            "races_bet": 120,
+            "hits": 65,
+            "hit_rate_pct": 54.17,
+            "stake_jpy": 12000,
+            "return_jpy": 11280,
+            "profit_jpy": -720,
+            "roi_pct": 94.0,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                75.5462,
-                118.4874
+                74.25,
+                114.8333
               ]
             }
           }
         }
       },
       "model_disagrees_with_market_favorite": {
-        "races": 154,
-        "model_top1_hit_rate_pct": 11.04,
-        "market_favorite_hit_rate_pct": 36.36,
-        "model_top3_coverage_pct": 48.7,
-        "market_top3_coverage_pct": 70.13,
+        "races": 157,
+        "model_top1_hit_rate_pct": 10.83,
+        "market_favorite_hit_rate_pct": 33.76,
+        "model_top3_coverage_pct": 49.04,
+        "market_top3_coverage_pct": 66.88,
         "blend_top1": {
           "0.25": {
-            "races_bet": 154,
+            "races_bet": 157,
             "hits": 33,
-            "hit_rate_pct": 21.43,
-            "stake_jpy": 15400,
-            "return_jpy": 7430,
-            "profit_jpy": -7970,
-            "roi_pct": 48.25,
+            "hit_rate_pct": 21.02,
+            "stake_jpy": 15700,
+            "return_jpy": 7250,
+            "profit_jpy": -8450,
+            "roi_pct": 46.18,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                31.4286,
-                66.039
+                30.4459,
+                63.5669
               ]
             }
           },
           "0.50": {
-            "races_bet": 154,
-            "hits": 47,
-            "hit_rate_pct": 30.52,
-            "stake_jpy": 15400,
-            "return_jpy": 8320,
-            "profit_jpy": -7080,
-            "roi_pct": 54.03,
+            "races_bet": 157,
+            "hits": 44,
+            "hit_rate_pct": 28.03,
+            "stake_jpy": 15700,
+            "return_jpy": 7760,
+            "profit_jpy": -7940,
+            "roi_pct": 49.43,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                39.8052,
-                68.5065
+                37.0701,
+                63.2484
               ]
             }
           },
           "0.75": {
-            "races_bet": 154,
-            "hits": 51,
-            "hit_rate_pct": 33.12,
-            "stake_jpy": 15400,
-            "return_jpy": 11770,
-            "profit_jpy": -3630,
-            "roi_pct": 76.43,
+            "races_bet": 157,
+            "hits": 48,
+            "hit_rate_pct": 30.57,
+            "stake_jpy": 15700,
+            "return_jpy": 11280,
+            "profit_jpy": -4420,
+            "roi_pct": 71.85,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                51.2987,
-                106.9481
+                47.3885,
+                104.0127
               ]
             }
           }
         }
       },
       "model_top_is_market_rank_1_to_3": {
-        "races": 210,
-        "model_top1_hit_rate_pct": 38.1,
-        "market_favorite_hit_rate_pct": 50.48,
-        "model_top3_coverage_pct": 66.67,
-        "market_top3_coverage_pct": 79.05,
+        "races": 214,
+        "model_top1_hit_rate_pct": 36.92,
+        "market_favorite_hit_rate_pct": 47.2,
+        "model_top3_coverage_pct": 65.89,
+        "market_top3_coverage_pct": 77.1,
         "blend_top1": {
           "0.25": {
-            "races_bet": 210,
-            "hits": 89,
-            "hit_rate_pct": 42.38,
-            "stake_jpy": 21000,
-            "return_jpy": 16970,
-            "profit_jpy": -4030,
-            "roi_pct": 80.81,
+            "races_bet": 214,
+            "hits": 88,
+            "hit_rate_pct": 41.12,
+            "stake_jpy": 21400,
+            "return_jpy": 16560,
+            "profit_jpy": -4840,
+            "roi_pct": 77.38,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                65.381,
-                98.5238
+                61.8224,
+                93.6449
               ]
             }
           },
           "0.50": {
-            "races_bet": 210,
-            "hits": 98,
-            "hit_rate_pct": 46.67,
-            "stake_jpy": 21000,
-            "return_jpy": 16890,
-            "profit_jpy": -4110,
-            "roi_pct": 80.43,
+            "races_bet": 214,
+            "hits": 95,
+            "hit_rate_pct": 44.39,
+            "stake_jpy": 21400,
+            "return_jpy": 16340,
+            "profit_jpy": -5060,
+            "roi_pct": 76.36,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                66.381,
-                95.7619
+                62.1963,
+                91.3084
               ]
             }
           },
           "0.75": {
-            "races_bet": 210,
-            "hits": 102,
-            "hit_rate_pct": 48.57,
-            "stake_jpy": 21000,
-            "return_jpy": 20400,
-            "profit_jpy": -600,
-            "roi_pct": 97.14,
+            "races_bet": 214,
+            "hits": 98,
+            "hit_rate_pct": 45.79,
+            "stake_jpy": 21400,
+            "return_jpy": 19680,
+            "profit_jpy": -1720,
+            "roi_pct": 91.96,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                76.1905,
-                122.4286
+                70.7477,
+                116.2617
               ]
             }
           }
         }
       },
       "model_top_is_market_rank_4_to_6": {
-        "races": 50,
-        "model_top1_hit_rate_pct": 6.0,
-        "market_favorite_hit_rate_pct": 30.0,
-        "model_top3_coverage_pct": 36.0,
-        "market_top3_coverage_pct": 70.0,
+        "races": 49,
+        "model_top1_hit_rate_pct": 6.12,
+        "market_favorite_hit_rate_pct": 32.65,
+        "model_top3_coverage_pct": 36.73,
+        "market_top3_coverage_pct": 67.35,
         "blend_top1": {
           "0.25": {
-            "races_bet": 50,
+            "races_bet": 49,
             "hits": 10,
-            "hit_rate_pct": 20.0,
-            "stake_jpy": 5000,
-            "return_jpy": 1900,
-            "profit_jpy": -3100,
-            "roi_pct": 38.0,
+            "hit_rate_pct": 20.41,
+            "stake_jpy": 4900,
+            "return_jpy": 1970,
+            "profit_jpy": -2930,
+            "roi_pct": 40.2,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                16.2,
-                64.8
+                18.5714,
+                66.3265
               ]
             }
           },
           "0.50": {
-            "races_bet": 50,
-            "hits": 13,
-            "hit_rate_pct": 26.0,
-            "stake_jpy": 5000,
-            "return_jpy": 2300,
-            "profit_jpy": -2700,
-            "roi_pct": 46.0,
+            "races_bet": 49,
+            "hits": 12,
+            "hit_rate_pct": 24.49,
+            "stake_jpy": 4900,
+            "return_jpy": 2130,
+            "profit_jpy": -2770,
+            "roi_pct": 43.47,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                23.6,
-                71.0
+                22.449,
+                66.3265
               ]
             }
           },
           "0.75": {
-            "races_bet": 50,
+            "races_bet": 49,
             "hits": 14,
-            "hit_rate_pct": 28.0,
-            "stake_jpy": 5000,
-            "return_jpy": 2580,
-            "profit_jpy": -2420,
-            "roi_pct": 51.6,
+            "hit_rate_pct": 28.57,
+            "stake_jpy": 4900,
+            "return_jpy": 2650,
+            "profit_jpy": -2250,
+            "roi_pct": 54.08,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                28.4,
-                76.2
+                29.3878,
+                80.2041
               ]
             }
           }
         }
       },
       "model_top_is_market_rank_7_plus": {
-        "races": 13,
+        "races": 14,
         "model_top1_hit_rate_pct": 0.0,
-        "market_favorite_hit_rate_pct": 7.69,
-        "model_top3_coverage_pct": 38.46,
-        "market_top3_coverage_pct": 53.85,
+        "market_favorite_hit_rate_pct": 7.14,
+        "model_top3_coverage_pct": 35.71,
+        "market_top3_coverage_pct": 50.0,
         "blend_top1": {
           "0.25": {
-            "races_bet": 13,
+            "races_bet": 14,
             "hits": 0,
             "hit_rate_pct": 0.0,
-            "stake_jpy": 1300,
+            "stake_jpy": 1400,
             "return_jpy": 0,
-            "profit_jpy": -1300,
+            "profit_jpy": -1400,
             "roi_pct": 0.0,
             "roi_95ci": {
               "method": "race-level bootstrap",
@@ -6738,13 +6931,13 @@
             }
           },
           "0.50": {
-            "races_bet": 13,
+            "races_bet": 14,
             "hits": 2,
-            "hit_rate_pct": 15.38,
-            "stake_jpy": 1300,
+            "hit_rate_pct": 14.29,
+            "stake_jpy": 1400,
             "return_jpy": 570,
-            "profit_jpy": -730,
-            "roi_pct": 43.85,
+            "profit_jpy": -830,
+            "roi_pct": 40.71,
             "roi_95ci": {
               "method": "race-level bootstrap",
               "replicates": 0,
@@ -6752,13 +6945,13 @@
             }
           },
           "0.75": {
-            "races_bet": 13,
+            "races_bet": 14,
             "hits": 1,
-            "hit_rate_pct": 7.69,
-            "stake_jpy": 1300,
+            "hit_rate_pct": 7.14,
+            "stake_jpy": 1400,
             "return_jpy": 230,
-            "profit_jpy": -1070,
-            "roi_pct": 17.69,
+            "profit_jpy": -1170,
+            "roi_pct": 16.43,
             "roi_95ci": {
               "method": "race-level bootstrap",
               "replicates": 0,
@@ -6768,120 +6961,120 @@
         }
       },
       "market_favorite_is_model_rank_1_to_3": {
-        "races": 201,
-        "model_top1_hit_rate_pct": 38.81,
-        "market_favorite_hit_rate_pct": 47.76,
-        "model_top3_coverage_pct": 70.15,
-        "market_top3_coverage_pct": 80.6,
+        "races": 197,
+        "model_top1_hit_rate_pct": 38.58,
+        "market_favorite_hit_rate_pct": 46.19,
+        "model_top3_coverage_pct": 68.02,
+        "market_top3_coverage_pct": 79.19,
         "blend_top1": {
           "0.25": {
-            "races_bet": 201,
-            "hits": 91,
-            "hit_rate_pct": 45.27,
-            "stake_jpy": 20100,
-            "return_jpy": 16490,
-            "profit_jpy": -3610,
-            "roi_pct": 82.04,
+            "races_bet": 197,
+            "hits": 89,
+            "hit_rate_pct": 45.18,
+            "stake_jpy": 19700,
+            "return_jpy": 16040,
+            "profit_jpy": -3660,
+            "roi_pct": 81.42,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                66.8657,
-                99.403
+                65.6345,
+                98.3249
               ]
             }
           },
           "0.50": {
-            "races_bet": 201,
-            "hits": 95,
-            "hit_rate_pct": 47.26,
-            "stake_jpy": 20100,
-            "return_jpy": 16130,
-            "profit_jpy": -3970,
-            "roi_pct": 80.25,
+            "races_bet": 197,
+            "hits": 91,
+            "hit_rate_pct": 46.19,
+            "stake_jpy": 19700,
+            "return_jpy": 15540,
+            "profit_jpy": -4160,
+            "roi_pct": 78.88,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                65.2736,
-                95.6219
+                64.8731,
+                94.6193
               ]
             }
           },
           "0.75": {
-            "races_bet": 201,
-            "hits": 96,
-            "hit_rate_pct": 47.76,
-            "stake_jpy": 20100,
-            "return_jpy": 16640,
-            "profit_jpy": -3460,
-            "roi_pct": 82.79,
+            "races_bet": 197,
+            "hits": 91,
+            "hit_rate_pct": 46.19,
+            "stake_jpy": 19700,
+            "return_jpy": 15880,
+            "profit_jpy": -3820,
+            "roi_pct": 80.61,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                67.4627,
-                97.9104
+                66.1421,
+                97.2081
               ]
             }
           }
         }
       },
       "market_favorite_is_model_rank_4_to_6": {
-        "races": 42,
-        "model_top1_hit_rate_pct": 9.52,
-        "market_favorite_hit_rate_pct": 42.86,
-        "model_top3_coverage_pct": 33.33,
-        "market_top3_coverage_pct": 69.05,
+        "races": 50,
+        "model_top1_hit_rate_pct": 10.0,
+        "market_favorite_hit_rate_pct": 36.0,
+        "model_top3_coverage_pct": 42.0,
+        "market_top3_coverage_pct": 64.0,
         "blend_top1": {
           "0.25": {
-            "races_bet": 42,
+            "races_bet": 50,
             "hits": 7,
-            "hit_rate_pct": 16.67,
-            "stake_jpy": 4200,
+            "hit_rate_pct": 14.0,
+            "stake_jpy": 5000,
             "return_jpy": 1580,
-            "profit_jpy": -2620,
-            "roi_pct": 37.62,
+            "profit_jpy": -3420,
+            "roi_pct": 31.6,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                13.0952,
-                65.2381
+                10.4,
+                55.6
               ]
             }
           },
           "0.50": {
-            "races_bet": 42,
+            "races_bet": 50,
             "hits": 15,
-            "hit_rate_pct": 35.71,
-            "stake_jpy": 4200,
+            "hit_rate_pct": 30.0,
+            "stake_jpy": 5000,
             "return_jpy": 3010,
-            "profit_jpy": -1190,
-            "roi_pct": 71.67,
+            "profit_jpy": -1990,
+            "roi_pct": 60.2,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                41.6667,
-                105.2381
+                33.6,
+                88.4
               ]
             }
           },
           "0.75": {
-            "races_bet": 42,
-            "hits": 15,
-            "hit_rate_pct": 35.71,
-            "stake_jpy": 4200,
-            "return_jpy": 4510,
-            "profit_jpy": 310,
-            "roi_pct": 107.38,
+            "races_bet": 50,
+            "hits": 16,
+            "hit_rate_pct": 32.0,
+            "stake_jpy": 5000,
+            "return_jpy": 4750,
+            "profit_jpy": -250,
+            "roi_pct": 95.0,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                43.8095,
-                205.4762
+                40.8,
+                179.2
               ]
             }
           }
@@ -6890,24 +7083,24 @@
       "market_favorite_is_model_rank_7_plus": {
         "races": 30,
         "model_top1_hit_rate_pct": 3.33,
-        "market_favorite_hit_rate_pct": 26.67,
-        "model_top3_coverage_pct": 26.67,
+        "market_favorite_hit_rate_pct": 30.0,
+        "model_top3_coverage_pct": 30.0,
         "market_top3_coverage_pct": 56.67,
         "blend_top1": {
           "0.25": {
             "races_bet": 30,
-            "hits": 1,
-            "hit_rate_pct": 3.33,
+            "hits": 2,
+            "hit_rate_pct": 6.67,
             "stake_jpy": 3000,
-            "return_jpy": 800,
-            "profit_jpy": -2200,
-            "roi_pct": 26.67,
+            "return_jpy": 910,
+            "profit_jpy": -2090,
+            "roi_pct": 30.33,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
                 0.0,
-                80.0
+                87.3333
               ]
             }
           },
@@ -6916,15 +7109,15 @@
             "hits": 3,
             "hit_rate_pct": 10.0,
             "stake_jpy": 3000,
-            "return_jpy": 620,
-            "profit_jpy": -2380,
-            "roi_pct": 20.67,
+            "return_jpy": 490,
+            "profit_jpy": -2510,
+            "roi_pct": 16.33,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
                 0.0,
-                44.6667
+                36.3333
               ]
             }
           },
@@ -6933,15 +7126,15 @@
             "hits": 6,
             "hit_rate_pct": 20.0,
             "stake_jpy": 3000,
-            "return_jpy": 2060,
-            "profit_jpy": -940,
-            "roi_pct": 68.67,
+            "return_jpy": 1930,
+            "profit_jpy": -1070,
+            "roi_pct": 64.33,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                15.0,
-                146.6667
+                13.6667,
+                139.6667
               ]
             }
           }
@@ -6951,9 +7144,9 @@
   },
   "time_bucket_market_movement": {
     "selected_races_by_bucket": {
-      "T10": 133,
-      "T5": 80,
-      "T2": 33
+      "T10": 137,
+      "T5": 81,
+      "T2": 36
     },
     "T10_to_T5": {
       "matched_races": 4,
@@ -7003,333 +7196,333 @@
     "note": "Odds change is (later captured odds / earlier captured odds - 1); negative means odds shortened. Only horses present in both snapshots are compared."
   },
   "trio_evaluation": {
-    "races_with_official_trio_result": 874,
+    "races_with_official_trio_result": 908,
     "candidate_combo_coverage": {
-      "races_with_matched_candidate_odds": 870,
-      "mean_matched_candidates_per_race": 156.17
+      "races_with_matched_candidate_odds": 904,
+      "mean_matched_candidates_per_race": 155.17
     },
     "development": {
-      "races": 601,
+      "races": 631,
       "top7_podium_coverage": {
         "model": {
-          "races": 601,
-          "full_podium_hits": 395,
-          "full_podium_coverage_pct": 65.72,
+          "races": 631,
+          "full_podium_hits": 413,
+          "full_podium_coverage_pct": 65.45,
           "mean_podium_horses_captured": 2.609
         },
         "market": {
-          "races": 601,
-          "full_podium_hits": 437,
-          "full_podium_coverage_pct": 72.71,
-          "mean_podium_horses_captured": 2.707
+          "races": 631,
+          "full_podium_hits": 457,
+          "full_podium_coverage_pct": 72.42,
+          "mean_podium_horses_captured": 2.705
         },
         "blend_candidates": {
           "0.00": {
-            "races": 601,
-            "full_podium_hits": 395,
-            "full_podium_coverage_pct": 65.72,
+            "races": 631,
+            "full_podium_hits": 413,
+            "full_podium_coverage_pct": 65.45,
             "mean_podium_horses_captured": 2.609
           },
           "0.25": {
-            "races": 601,
-            "full_podium_hits": 434,
-            "full_podium_coverage_pct": 72.21,
-            "mean_podium_horses_captured": 2.697
+            "races": 631,
+            "full_podium_hits": 453,
+            "full_podium_coverage_pct": 71.79,
+            "mean_podium_horses_captured": 2.693
           },
           "0.50": {
-            "races": 601,
-            "full_podium_hits": 441,
+            "races": 631,
+            "full_podium_hits": 463,
             "full_podium_coverage_pct": 73.38,
-            "mean_podium_horses_captured": 2.722
+            "mean_podium_horses_captured": 2.723
           },
           "0.75": {
-            "races": 601,
-            "full_podium_hits": 456,
-            "full_podium_coverage_pct": 75.87,
-            "mean_podium_horses_captured": 2.745
+            "races": 631,
+            "full_podium_hits": 477,
+            "full_podium_coverage_pct": 75.59,
+            "mean_podium_horses_captured": 2.743
           },
           "1.00": {
-            "races": 601,
-            "full_podium_hits": 437,
-            "full_podium_coverage_pct": 72.71,
-            "mean_podium_horses_captured": 2.707
+            "races": 631,
+            "full_podium_hits": 457,
+            "full_podium_coverage_pct": 72.42,
+            "mean_podium_horses_captured": 2.705
           }
         }
       },
       "ticket_strategies": {
         "3": {
-          "races": 601,
-          "hit_races": 149,
-          "race_hit_rate_pct": 24.79,
-          "tickets": 1803,
-          "stake_jpy": 180300,
-          "return_jpy": 108240,
-          "profit_jpy": -72060,
-          "roi_pct": 60.03,
+          "races": 631,
+          "hit_races": 153,
+          "race_hit_rate_pct": 24.25,
+          "tickets": 1893,
+          "stake_jpy": 189300,
+          "return_jpy": 110960,
+          "profit_jpy": -78340,
+          "roi_pct": 58.62,
           "average_tickets_per_race": 3.0
         },
         "6": {
-          "races": 601,
-          "hit_races": 232,
-          "race_hit_rate_pct": 38.6,
-          "tickets": 3606,
-          "stake_jpy": 360600,
-          "return_jpy": 236010,
-          "profit_jpy": -124590,
-          "roi_pct": 65.45,
+          "races": 631,
+          "hit_races": 238,
+          "race_hit_rate_pct": 37.72,
+          "tickets": 3786,
+          "stake_jpy": 378600,
+          "return_jpy": 242460,
+          "profit_jpy": -136140,
+          "roi_pct": 64.04,
           "average_tickets_per_race": 6.0
         },
         "9": {
-          "races": 601,
-          "hit_races": 273,
-          "race_hit_rate_pct": 45.42,
-          "tickets": 5409,
-          "stake_jpy": 540900,
-          "return_jpy": 329880,
-          "profit_jpy": -211020,
-          "roi_pct": 60.99,
+          "races": 631,
+          "hit_races": 286,
+          "race_hit_rate_pct": 45.32,
+          "tickets": 5679,
+          "stake_jpy": 567900,
+          "return_jpy": 355770,
+          "profit_jpy": -212130,
+          "roi_pct": 62.65,
           "average_tickets_per_race": 9.0
         },
         "12": {
-          "races": 601,
-          "hit_races": 322,
-          "race_hit_rate_pct": 53.58,
-          "tickets": 7200,
-          "stake_jpy": 720000,
-          "return_jpy": 440120,
-          "profit_jpy": -279880,
-          "roi_pct": 61.13,
+          "races": 631,
+          "hit_races": 338,
+          "race_hit_rate_pct": 53.57,
+          "tickets": 7560,
+          "stake_jpy": 756000,
+          "return_jpy": 482750,
+          "profit_jpy": -273250,
+          "roi_pct": 63.86,
           "average_tickets_per_race": 11.98
         }
       },
       "ticket_strategies_by_blend": {
         "0.00": {
           "3": {
-            "races": 601,
-            "hit_races": 110,
-            "race_hit_rate_pct": 18.3,
-            "tickets": 1803,
-            "stake_jpy": 180300,
-            "return_jpy": 99190,
-            "profit_jpy": -81110,
-            "roi_pct": 55.01,
+            "races": 631,
+            "hit_races": 115,
+            "race_hit_rate_pct": 18.23,
+            "tickets": 1893,
+            "stake_jpy": 189300,
+            "return_jpy": 103450,
+            "profit_jpy": -85850,
+            "roi_pct": 54.65,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 601,
-            "hit_races": 180,
-            "race_hit_rate_pct": 29.95,
-            "tickets": 3606,
-            "stake_jpy": 360600,
-            "return_jpy": 237110,
-            "profit_jpy": -123490,
-            "roi_pct": 65.75,
+            "races": 631,
+            "hit_races": 188,
+            "race_hit_rate_pct": 29.79,
+            "tickets": 3786,
+            "stake_jpy": 378600,
+            "return_jpy": 249350,
+            "profit_jpy": -129250,
+            "roi_pct": 65.86,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 601,
-            "hit_races": 230,
-            "race_hit_rate_pct": 38.27,
-            "tickets": 5409,
-            "stake_jpy": 540900,
-            "return_jpy": 326170,
-            "profit_jpy": -214730,
-            "roi_pct": 60.3,
+            "races": 631,
+            "hit_races": 239,
+            "race_hit_rate_pct": 37.88,
+            "tickets": 5679,
+            "stake_jpy": 567900,
+            "return_jpy": 344370,
+            "profit_jpy": -223530,
+            "roi_pct": 60.64,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 601,
-            "hit_races": 270,
-            "race_hit_rate_pct": 44.93,
-            "tickets": 7200,
-            "stake_jpy": 720000,
-            "return_jpy": 415580,
-            "profit_jpy": -304420,
-            "roi_pct": 57.72,
+            "races": 631,
+            "hit_races": 281,
+            "race_hit_rate_pct": 44.53,
+            "tickets": 7560,
+            "stake_jpy": 756000,
+            "return_jpy": 440560,
+            "profit_jpy": -315440,
+            "roi_pct": 58.28,
             "average_tickets_per_race": 11.98
           }
         },
         "0.25": {
           "3": {
-            "races": 601,
-            "hit_races": 131,
-            "race_hit_rate_pct": 21.8,
-            "tickets": 1803,
-            "stake_jpy": 180300,
-            "return_jpy": 102840,
-            "profit_jpy": -77460,
-            "roi_pct": 57.04,
+            "races": 631,
+            "hit_races": 135,
+            "race_hit_rate_pct": 21.39,
+            "tickets": 1893,
+            "stake_jpy": 189300,
+            "return_jpy": 105560,
+            "profit_jpy": -83740,
+            "roi_pct": 55.76,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 601,
-            "hit_races": 215,
-            "race_hit_rate_pct": 35.77,
-            "tickets": 3606,
-            "stake_jpy": 360600,
-            "return_jpy": 222650,
-            "profit_jpy": -137950,
-            "roi_pct": 61.74,
+            "races": 631,
+            "hit_races": 223,
+            "race_hit_rate_pct": 35.34,
+            "tickets": 3786,
+            "stake_jpy": 378600,
+            "return_jpy": 232560,
+            "profit_jpy": -146040,
+            "roi_pct": 61.43,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 601,
-            "hit_races": 267,
-            "race_hit_rate_pct": 44.43,
-            "tickets": 5409,
-            "stake_jpy": 540900,
-            "return_jpy": 346820,
-            "profit_jpy": -194080,
-            "roi_pct": 64.12,
+            "races": 631,
+            "hit_races": 277,
+            "race_hit_rate_pct": 43.9,
+            "tickets": 5679,
+            "stake_jpy": 567900,
+            "return_jpy": 363220,
+            "profit_jpy": -204680,
+            "roi_pct": 63.96,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 601,
-            "hit_races": 311,
-            "race_hit_rate_pct": 51.75,
-            "tickets": 7200,
-            "stake_jpy": 720000,
-            "return_jpy": 459180,
-            "profit_jpy": -260820,
-            "roi_pct": 63.77,
+            "races": 631,
+            "hit_races": 322,
+            "race_hit_rate_pct": 51.03,
+            "tickets": 7560,
+            "stake_jpy": 756000,
+            "return_jpy": 481830,
+            "profit_jpy": -274170,
+            "roi_pct": 63.73,
             "average_tickets_per_race": 11.98
           }
         },
         "0.50": {
           "3": {
-            "races": 601,
-            "hit_races": 149,
-            "race_hit_rate_pct": 24.79,
-            "tickets": 1803,
-            "stake_jpy": 180300,
-            "return_jpy": 108240,
-            "profit_jpy": -72060,
-            "roi_pct": 60.03,
+            "races": 631,
+            "hit_races": 153,
+            "race_hit_rate_pct": 24.25,
+            "tickets": 1893,
+            "stake_jpy": 189300,
+            "return_jpy": 110960,
+            "profit_jpy": -78340,
+            "roi_pct": 58.62,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 601,
-            "hit_races": 232,
-            "race_hit_rate_pct": 38.6,
-            "tickets": 3606,
-            "stake_jpy": 360600,
-            "return_jpy": 236010,
-            "profit_jpy": -124590,
-            "roi_pct": 65.45,
+            "races": 631,
+            "hit_races": 238,
+            "race_hit_rate_pct": 37.72,
+            "tickets": 3786,
+            "stake_jpy": 378600,
+            "return_jpy": 242460,
+            "profit_jpy": -136140,
+            "roi_pct": 64.04,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 601,
-            "hit_races": 273,
-            "race_hit_rate_pct": 45.42,
-            "tickets": 5409,
-            "stake_jpy": 540900,
-            "return_jpy": 329880,
-            "profit_jpy": -211020,
-            "roi_pct": 60.99,
+            "races": 631,
+            "hit_races": 286,
+            "race_hit_rate_pct": 45.32,
+            "tickets": 5679,
+            "stake_jpy": 567900,
+            "return_jpy": 355770,
+            "profit_jpy": -212130,
+            "roi_pct": 62.65,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 601,
-            "hit_races": 322,
-            "race_hit_rate_pct": 53.58,
-            "tickets": 7200,
-            "stake_jpy": 720000,
-            "return_jpy": 440120,
-            "profit_jpy": -279880,
-            "roi_pct": 61.13,
+            "races": 631,
+            "hit_races": 338,
+            "race_hit_rate_pct": 53.57,
+            "tickets": 7560,
+            "stake_jpy": 756000,
+            "return_jpy": 482750,
+            "profit_jpy": -273250,
+            "roi_pct": 63.86,
             "average_tickets_per_race": 11.98
           }
         },
         "0.75": {
           "3": {
-            "races": 601,
-            "hit_races": 154,
-            "race_hit_rate_pct": 25.62,
-            "tickets": 1803,
-            "stake_jpy": 180300,
-            "return_jpy": 102140,
-            "profit_jpy": -78160,
-            "roi_pct": 56.65,
+            "races": 631,
+            "hit_races": 159,
+            "race_hit_rate_pct": 25.2,
+            "tickets": 1893,
+            "stake_jpy": 189300,
+            "return_jpy": 113850,
+            "profit_jpy": -75450,
+            "roi_pct": 60.14,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 601,
-            "hit_races": 234,
-            "race_hit_rate_pct": 38.94,
-            "tickets": 3606,
-            "stake_jpy": 360600,
-            "return_jpy": 232310,
-            "profit_jpy": -128290,
-            "roi_pct": 64.42,
+            "races": 631,
+            "hit_races": 242,
+            "race_hit_rate_pct": 38.35,
+            "tickets": 3786,
+            "stake_jpy": 378600,
+            "return_jpy": 251640,
+            "profit_jpy": -126960,
+            "roi_pct": 66.47,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 601,
-            "hit_races": 286,
-            "race_hit_rate_pct": 47.59,
-            "tickets": 5409,
-            "stake_jpy": 540900,
-            "return_jpy": 334970,
-            "profit_jpy": -205930,
-            "roi_pct": 61.93,
+            "races": 631,
+            "hit_races": 297,
+            "race_hit_rate_pct": 47.07,
+            "tickets": 5679,
+            "stake_jpy": 567900,
+            "return_jpy": 366930,
+            "profit_jpy": -200970,
+            "roi_pct": 64.61,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 601,
-            "hit_races": 336,
-            "race_hit_rate_pct": 55.91,
-            "tickets": 7200,
-            "stake_jpy": 720000,
-            "return_jpy": 442610,
-            "profit_jpy": -277390,
-            "roi_pct": 61.47,
+            "races": 631,
+            "hit_races": 350,
+            "race_hit_rate_pct": 55.47,
+            "tickets": 7560,
+            "stake_jpy": 756000,
+            "return_jpy": 482440,
+            "profit_jpy": -273560,
+            "roi_pct": 63.81,
             "average_tickets_per_race": 11.98
           }
         },
         "1.00": {
           "3": {
-            "races": 601,
-            "hit_races": 152,
-            "race_hit_rate_pct": 25.29,
-            "tickets": 1803,
-            "stake_jpy": 180300,
-            "return_jpy": 110760,
-            "profit_jpy": -69540,
-            "roi_pct": 61.43,
+            "races": 631,
+            "hit_races": 158,
+            "race_hit_rate_pct": 25.04,
+            "tickets": 1893,
+            "stake_jpy": 189300,
+            "return_jpy": 123890,
+            "profit_jpy": -65410,
+            "roi_pct": 65.45,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 601,
-            "hit_races": 223,
-            "race_hit_rate_pct": 37.1,
-            "tickets": 3606,
-            "stake_jpy": 360600,
-            "return_jpy": 207580,
-            "profit_jpy": -153020,
-            "roi_pct": 57.57,
+            "races": 631,
+            "hit_races": 230,
+            "race_hit_rate_pct": 36.45,
+            "tickets": 3786,
+            "stake_jpy": 378600,
+            "return_jpy": 221350,
+            "profit_jpy": -157250,
+            "roi_pct": 58.47,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 601,
-            "hit_races": 282,
-            "race_hit_rate_pct": 46.92,
-            "tickets": 5409,
-            "stake_jpy": 540900,
-            "return_jpy": 315060,
-            "profit_jpy": -225840,
-            "roi_pct": 58.25,
+            "races": 631,
+            "hit_races": 291,
+            "race_hit_rate_pct": 46.12,
+            "tickets": 5679,
+            "stake_jpy": 567900,
+            "return_jpy": 337480,
+            "profit_jpy": -230420,
+            "roi_pct": 59.43,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 601,
-            "hit_races": 320,
-            "race_hit_rate_pct": 53.24,
-            "tickets": 7200,
-            "stake_jpy": 720000,
-            "return_jpy": 390120,
-            "profit_jpy": -329880,
-            "roi_pct": 54.18,
+            "races": 631,
+            "hit_races": 331,
+            "race_hit_rate_pct": 52.46,
+            "tickets": 7560,
+            "stake_jpy": 756000,
+            "return_jpy": 420330,
+            "profit_jpy": -335670,
+            "roi_pct": 55.6,
             "average_tickets_per_race": 11.98
           }
         }
@@ -7337,466 +7530,466 @@
       "candidate_combo_strategies": {
         "probability": {
           "3": {
-            "races": 597,
-            "hit_races": 115,
-            "race_hit_rate_pct": 19.26,
-            "tickets": 1791,
-            "stake_jpy": 179100,
-            "return_jpy": 96830,
-            "profit_jpy": -82270,
-            "roi_pct": 54.06,
+            "races": 627,
+            "hit_races": 120,
+            "race_hit_rate_pct": 19.14,
+            "tickets": 1881,
+            "stake_jpy": 188100,
+            "return_jpy": 101090,
+            "profit_jpy": -87010,
+            "roi_pct": 53.74,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 597,
-            "hit_races": 188,
-            "race_hit_rate_pct": 31.49,
-            "tickets": 3582,
-            "stake_jpy": 358200,
-            "return_jpy": 212520,
-            "profit_jpy": -145680,
-            "roi_pct": 59.33,
+            "races": 627,
+            "hit_races": 196,
+            "race_hit_rate_pct": 31.26,
+            "tickets": 3762,
+            "stake_jpy": 376200,
+            "return_jpy": 227230,
+            "profit_jpy": -148970,
+            "roi_pct": 60.4,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 597,
-            "hit_races": 240,
-            "race_hit_rate_pct": 40.2,
-            "tickets": 5373,
-            "stake_jpy": 537300,
-            "return_jpy": 317610,
-            "profit_jpy": -219690,
-            "roi_pct": 59.11,
+            "races": 627,
+            "hit_races": 248,
+            "race_hit_rate_pct": 39.55,
+            "tickets": 5643,
+            "stake_jpy": 564300,
+            "return_jpy": 332320,
+            "profit_jpy": -231980,
+            "roi_pct": 58.89,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 597,
-            "hit_races": 268,
-            "race_hit_rate_pct": 44.89,
-            "tickets": 7156,
-            "stake_jpy": 715600,
-            "return_jpy": 386140,
-            "profit_jpy": -329460,
-            "roi_pct": 53.96,
+            "races": 627,
+            "hit_races": 280,
+            "race_hit_rate_pct": 44.66,
+            "tickets": 7516,
+            "stake_jpy": 751600,
+            "return_jpy": 414960,
+            "profit_jpy": -336640,
+            "roi_pct": 55.21,
             "average_tickets_per_race": 11.99
           }
         },
         "expected_value": {
           "3": {
-            "races": 597,
-            "hit_races": 2,
-            "race_hit_rate_pct": 0.34,
-            "tickets": 1791,
-            "stake_jpy": 179100,
-            "return_jpy": 28840,
-            "profit_jpy": -150260,
-            "roi_pct": 16.1,
+            "races": 627,
+            "hit_races": 5,
+            "race_hit_rate_pct": 0.8,
+            "tickets": 1881,
+            "stake_jpy": 188100,
+            "return_jpy": 56820,
+            "profit_jpy": -131280,
+            "roi_pct": 30.21,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 597,
-            "hit_races": 8,
-            "race_hit_rate_pct": 1.34,
-            "tickets": 3582,
-            "stake_jpy": 358200,
-            "return_jpy": 66050,
-            "profit_jpy": -292150,
-            "roi_pct": 18.44,
+            "races": 627,
+            "hit_races": 12,
+            "race_hit_rate_pct": 1.91,
+            "tickets": 3762,
+            "stake_jpy": 376200,
+            "return_jpy": 99990,
+            "profit_jpy": -276210,
+            "roi_pct": 26.58,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 597,
-            "hit_races": 16,
-            "race_hit_rate_pct": 2.68,
-            "tickets": 5373,
-            "stake_jpy": 537300,
-            "return_jpy": 79870,
-            "profit_jpy": -457430,
-            "roi_pct": 14.87,
+            "races": 627,
+            "hit_races": 20,
+            "race_hit_rate_pct": 3.19,
+            "tickets": 5643,
+            "stake_jpy": 564300,
+            "return_jpy": 113810,
+            "profit_jpy": -450490,
+            "roi_pct": 20.17,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 597,
-            "hit_races": 26,
-            "race_hit_rate_pct": 4.36,
-            "tickets": 7156,
-            "stake_jpy": 715600,
-            "return_jpy": 136260,
-            "profit_jpy": -579340,
-            "roi_pct": 19.04,
+            "races": 627,
+            "hit_races": 30,
+            "race_hit_rate_pct": 4.78,
+            "tickets": 7516,
+            "stake_jpy": 751600,
+            "return_jpy": 170200,
+            "profit_jpy": -581400,
+            "roi_pct": 22.65,
             "average_tickets_per_race": 11.99
           }
         },
         "balanced_50_50": {
           "3": {
-            "races": 597,
-            "hit_races": 18,
-            "race_hit_rate_pct": 3.02,
-            "tickets": 1791,
-            "stake_jpy": 179100,
-            "return_jpy": 40170,
-            "profit_jpy": -138930,
-            "roi_pct": 22.43,
+            "races": 627,
+            "hit_races": 19,
+            "race_hit_rate_pct": 3.03,
+            "tickets": 1881,
+            "stake_jpy": 188100,
+            "return_jpy": 41710,
+            "profit_jpy": -146390,
+            "roi_pct": 22.17,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 597,
-            "hit_races": 35,
-            "race_hit_rate_pct": 5.86,
-            "tickets": 3582,
-            "stake_jpy": 358200,
-            "return_jpy": 128870,
-            "profit_jpy": -229330,
-            "roi_pct": 35.98,
+            "races": 627,
+            "hit_races": 39,
+            "race_hit_rate_pct": 6.22,
+            "tickets": 3762,
+            "stake_jpy": 376200,
+            "return_jpy": 162810,
+            "profit_jpy": -213390,
+            "roi_pct": 43.28,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 597,
-            "hit_races": 51,
-            "race_hit_rate_pct": 8.54,
-            "tickets": 5373,
-            "stake_jpy": 537300,
-            "return_jpy": 177480,
-            "profit_jpy": -359820,
-            "roi_pct": 33.03,
+            "races": 627,
+            "hit_races": 55,
+            "race_hit_rate_pct": 8.77,
+            "tickets": 5643,
+            "stake_jpy": 564300,
+            "return_jpy": 211420,
+            "profit_jpy": -352880,
+            "roi_pct": 37.47,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 597,
-            "hit_races": 72,
-            "race_hit_rate_pct": 12.06,
-            "tickets": 7156,
-            "stake_jpy": 715600,
-            "return_jpy": 294120,
-            "profit_jpy": -421480,
-            "roi_pct": 41.1,
+            "races": 627,
+            "hit_races": 79,
+            "race_hit_rate_pct": 12.6,
+            "tickets": 7516,
+            "stake_jpy": 751600,
+            "return_jpy": 357290,
+            "profit_jpy": -394310,
+            "roi_pct": 47.54,
             "average_tickets_per_race": 11.99
           }
         }
       }
     },
     "holdout": {
-      "races": 273,
+      "races": 277,
       "top7_podium_coverage": {
         "model": {
-          "races": 273,
-          "full_podium_hits": 175,
-          "full_podium_coverage_pct": 64.1,
-          "mean_podium_horses_captured": 2.575
+          "races": 277,
+          "full_podium_hits": 181,
+          "full_podium_coverage_pct": 65.34,
+          "mean_podium_horses_captured": 2.578
         },
         "market": {
-          "races": 273,
-          "full_podium_hits": 197,
-          "full_podium_coverage_pct": 72.16,
-          "mean_podium_horses_captured": 2.696
+          "races": 277,
+          "full_podium_hits": 202,
+          "full_podium_coverage_pct": 72.92,
+          "mean_podium_horses_captured": 2.704
         },
         "blend_candidates": {
           "0.00": {
-            "races": 273,
-            "full_podium_hits": 175,
-            "full_podium_coverage_pct": 64.1,
-            "mean_podium_horses_captured": 2.575
+            "races": 277,
+            "full_podium_hits": 181,
+            "full_podium_coverage_pct": 65.34,
+            "mean_podium_horses_captured": 2.578
           },
           "0.25": {
-            "races": 273,
-            "full_podium_hits": 189,
-            "full_podium_coverage_pct": 69.23,
-            "mean_podium_horses_captured": 2.652
+            "races": 277,
+            "full_podium_hits": 198,
+            "full_podium_coverage_pct": 71.48,
+            "mean_podium_horses_captured": 2.675
           },
           "0.50": {
-            "races": 273,
+            "races": 277,
             "full_podium_hits": 189,
-            "full_podium_coverage_pct": 69.23,
-            "mean_podium_horses_captured": 2.659
+            "full_podium_coverage_pct": 68.23,
+            "mean_podium_horses_captured": 2.646
           },
           "0.75": {
-            "races": 273,
-            "full_podium_hits": 194,
-            "full_podium_coverage_pct": 71.06,
-            "mean_podium_horses_captured": 2.681
+            "races": 277,
+            "full_podium_hits": 198,
+            "full_podium_coverage_pct": 71.48,
+            "mean_podium_horses_captured": 2.682
           },
           "1.00": {
-            "races": 273,
-            "full_podium_hits": 197,
-            "full_podium_coverage_pct": 72.16,
-            "mean_podium_horses_captured": 2.696
+            "races": 277,
+            "full_podium_hits": 202,
+            "full_podium_coverage_pct": 72.92,
+            "mean_podium_horses_captured": 2.704
           }
         }
       },
       "ticket_strategies": {
         "3": {
-          "races": 273,
-          "hit_races": 53,
-          "race_hit_rate_pct": 19.41,
-          "tickets": 819,
-          "stake_jpy": 81900,
-          "return_jpy": 36510,
-          "profit_jpy": -45390,
-          "roi_pct": 44.58,
+          "races": 277,
+          "hit_races": 56,
+          "race_hit_rate_pct": 20.22,
+          "tickets": 831,
+          "stake_jpy": 83100,
+          "return_jpy": 38800,
+          "profit_jpy": -44300,
+          "roi_pct": 46.69,
           "average_tickets_per_race": 3.0
         },
         "6": {
-          "races": 273,
-          "hit_races": 94,
-          "race_hit_rate_pct": 34.43,
-          "tickets": 1638,
-          "stake_jpy": 163800,
-          "return_jpy": 99400,
-          "profit_jpy": -64400,
-          "roi_pct": 60.68,
+          "races": 277,
+          "hit_races": 100,
+          "race_hit_rate_pct": 36.1,
+          "tickets": 1662,
+          "stake_jpy": 166200,
+          "return_jpy": 106490,
+          "profit_jpy": -59710,
+          "roi_pct": 64.07,
           "average_tickets_per_race": 6.0
         },
         "9": {
-          "races": 273,
-          "hit_races": 116,
-          "race_hit_rate_pct": 42.49,
-          "tickets": 2457,
-          "stake_jpy": 245700,
-          "return_jpy": 146060,
-          "profit_jpy": -99640,
-          "roi_pct": 59.45,
+          "races": 277,
+          "hit_races": 117,
+          "race_hit_rate_pct": 42.24,
+          "tickets": 2493,
+          "stake_jpy": 249300,
+          "return_jpy": 140660,
+          "profit_jpy": -108640,
+          "roi_pct": 56.42,
           "average_tickets_per_race": 9.0
         },
         "12": {
-          "races": 273,
-          "hit_races": 132,
-          "race_hit_rate_pct": 48.35,
-          "tickets": 3276,
-          "stake_jpy": 327600,
-          "return_jpy": 201510,
-          "profit_jpy": -126090,
-          "roi_pct": 61.51,
+          "races": 277,
+          "hit_races": 131,
+          "race_hit_rate_pct": 47.29,
+          "tickets": 3324,
+          "stake_jpy": 332400,
+          "return_jpy": 183190,
+          "profit_jpy": -149210,
+          "roi_pct": 55.11,
           "average_tickets_per_race": 12.0
         }
       },
       "ticket_strategies_by_blend": {
         "0.00": {
           "3": {
-            "races": 273,
-            "hit_races": 41,
-            "race_hit_rate_pct": 15.02,
-            "tickets": 819,
-            "stake_jpy": 81900,
-            "return_jpy": 34680,
-            "profit_jpy": -47220,
-            "roi_pct": 42.34,
+            "races": 277,
+            "hit_races": 46,
+            "race_hit_rate_pct": 16.61,
+            "tickets": 831,
+            "stake_jpy": 83100,
+            "return_jpy": 56400,
+            "profit_jpy": -26700,
+            "roi_pct": 67.87,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 273,
-            "hit_races": 72,
-            "race_hit_rate_pct": 26.37,
-            "tickets": 1638,
-            "stake_jpy": 163800,
-            "return_jpy": 94280,
-            "profit_jpy": -69520,
-            "roi_pct": 57.56,
+            "races": 277,
+            "hit_races": 77,
+            "race_hit_rate_pct": 27.8,
+            "tickets": 1662,
+            "stake_jpy": 166200,
+            "return_jpy": 117440,
+            "profit_jpy": -48760,
+            "roi_pct": 70.66,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 273,
-            "hit_races": 91,
-            "race_hit_rate_pct": 33.33,
-            "tickets": 2457,
-            "stake_jpy": 245700,
-            "return_jpy": 140530,
-            "profit_jpy": -105170,
-            "roi_pct": 57.2,
+            "races": 277,
+            "hit_races": 96,
+            "race_hit_rate_pct": 34.66,
+            "tickets": 2493,
+            "stake_jpy": 249300,
+            "return_jpy": 159020,
+            "profit_jpy": -90280,
+            "roi_pct": 63.79,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 273,
-            "hit_races": 109,
-            "race_hit_rate_pct": 39.93,
-            "tickets": 3276,
-            "stake_jpy": 327600,
-            "return_jpy": 235010,
-            "profit_jpy": -92590,
-            "roi_pct": 71.74,
+            "races": 277,
+            "hit_races": 115,
+            "race_hit_rate_pct": 41.52,
+            "tickets": 3324,
+            "stake_jpy": 332400,
+            "return_jpy": 250190,
+            "profit_jpy": -82210,
+            "roi_pct": 75.27,
             "average_tickets_per_race": 12.0
           }
         },
         "0.25": {
           "3": {
-            "races": 273,
-            "hit_races": 51,
-            "race_hit_rate_pct": 18.68,
-            "tickets": 819,
-            "stake_jpy": 81900,
-            "return_jpy": 40050,
-            "profit_jpy": -41850,
-            "roi_pct": 48.9,
+            "races": 277,
+            "hit_races": 53,
+            "race_hit_rate_pct": 19.13,
+            "tickets": 831,
+            "stake_jpy": 83100,
+            "return_jpy": 42070,
+            "profit_jpy": -41030,
+            "roi_pct": 50.63,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 273,
-            "hit_races": 83,
-            "race_hit_rate_pct": 30.4,
-            "tickets": 1638,
-            "stake_jpy": 163800,
-            "return_jpy": 94610,
-            "profit_jpy": -69190,
-            "roi_pct": 57.76,
+            "races": 277,
+            "hit_races": 87,
+            "race_hit_rate_pct": 31.41,
+            "tickets": 1662,
+            "stake_jpy": 166200,
+            "return_jpy": 98860,
+            "profit_jpy": -67340,
+            "roi_pct": 59.48,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 273,
-            "hit_races": 101,
-            "race_hit_rate_pct": 37.0,
-            "tickets": 2457,
-            "stake_jpy": 245700,
-            "return_jpy": 136120,
-            "profit_jpy": -109580,
-            "roi_pct": 55.4,
+            "races": 277,
+            "hit_races": 107,
+            "race_hit_rate_pct": 38.63,
+            "tickets": 2493,
+            "stake_jpy": 249300,
+            "return_jpy": 145320,
+            "profit_jpy": -103980,
+            "roi_pct": 58.29,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 273,
-            "hit_races": 127,
-            "race_hit_rate_pct": 46.52,
-            "tickets": 3276,
-            "stake_jpy": 327600,
-            "return_jpy": 194280,
-            "profit_jpy": -133320,
-            "roi_pct": 59.3,
+            "races": 277,
+            "hit_races": 132,
+            "race_hit_rate_pct": 47.65,
+            "tickets": 3324,
+            "stake_jpy": 332400,
+            "return_jpy": 197230,
+            "profit_jpy": -135170,
+            "roi_pct": 59.34,
             "average_tickets_per_race": 12.0
           }
         },
         "0.50": {
           "3": {
-            "races": 273,
-            "hit_races": 53,
-            "race_hit_rate_pct": 19.41,
-            "tickets": 819,
-            "stake_jpy": 81900,
-            "return_jpy": 36510,
-            "profit_jpy": -45390,
-            "roi_pct": 44.58,
+            "races": 277,
+            "hit_races": 56,
+            "race_hit_rate_pct": 20.22,
+            "tickets": 831,
+            "stake_jpy": 83100,
+            "return_jpy": 38800,
+            "profit_jpy": -44300,
+            "roi_pct": 46.69,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 273,
-            "hit_races": 94,
-            "race_hit_rate_pct": 34.43,
-            "tickets": 1638,
-            "stake_jpy": 163800,
-            "return_jpy": 99400,
-            "profit_jpy": -64400,
-            "roi_pct": 60.68,
+            "races": 277,
+            "hit_races": 100,
+            "race_hit_rate_pct": 36.1,
+            "tickets": 1662,
+            "stake_jpy": 166200,
+            "return_jpy": 106490,
+            "profit_jpy": -59710,
+            "roi_pct": 64.07,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 273,
-            "hit_races": 116,
-            "race_hit_rate_pct": 42.49,
-            "tickets": 2457,
-            "stake_jpy": 245700,
-            "return_jpy": 146060,
-            "profit_jpy": -99640,
-            "roi_pct": 59.45,
+            "races": 277,
+            "hit_races": 117,
+            "race_hit_rate_pct": 42.24,
+            "tickets": 2493,
+            "stake_jpy": 249300,
+            "return_jpy": 140660,
+            "profit_jpy": -108640,
+            "roi_pct": 56.42,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 273,
-            "hit_races": 132,
-            "race_hit_rate_pct": 48.35,
-            "tickets": 3276,
-            "stake_jpy": 327600,
-            "return_jpy": 201510,
-            "profit_jpy": -126090,
-            "roi_pct": 61.51,
+            "races": 277,
+            "hit_races": 131,
+            "race_hit_rate_pct": 47.29,
+            "tickets": 3324,
+            "stake_jpy": 332400,
+            "return_jpy": 183190,
+            "profit_jpy": -149210,
+            "roi_pct": 55.11,
             "average_tickets_per_race": 12.0
           }
         },
         "0.75": {
           "3": {
-            "races": 273,
-            "hit_races": 52,
-            "race_hit_rate_pct": 19.05,
-            "tickets": 819,
-            "stake_jpy": 81900,
-            "return_jpy": 45170,
-            "profit_jpy": -36730,
-            "roi_pct": 55.15,
+            "races": 277,
+            "hit_races": 55,
+            "race_hit_rate_pct": 19.86,
+            "tickets": 831,
+            "stake_jpy": 83100,
+            "return_jpy": 40330,
+            "profit_jpy": -42770,
+            "roi_pct": 48.53,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 273,
-            "hit_races": 89,
-            "race_hit_rate_pct": 32.6,
-            "tickets": 1638,
-            "stake_jpy": 163800,
-            "return_jpy": 101120,
-            "profit_jpy": -62680,
-            "roi_pct": 61.73,
+            "races": 277,
+            "hit_races": 92,
+            "race_hit_rate_pct": 33.21,
+            "tickets": 1662,
+            "stake_jpy": 166200,
+            "return_jpy": 92860,
+            "profit_jpy": -73340,
+            "roi_pct": 55.87,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 273,
-            "hit_races": 107,
-            "race_hit_rate_pct": 39.19,
-            "tickets": 2457,
-            "stake_jpy": 245700,
-            "return_jpy": 145610,
-            "profit_jpy": -100090,
-            "roi_pct": 59.26,
+            "races": 277,
+            "hit_races": 110,
+            "race_hit_rate_pct": 39.71,
+            "tickets": 2493,
+            "stake_jpy": 249300,
+            "return_jpy": 129480,
+            "profit_jpy": -119820,
+            "roi_pct": 51.94,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 273,
-            "hit_races": 131,
-            "race_hit_rate_pct": 47.99,
-            "tickets": 3276,
-            "stake_jpy": 327600,
-            "return_jpy": 201140,
-            "profit_jpy": -126460,
-            "roi_pct": 61.4,
+            "races": 277,
+            "hit_races": 134,
+            "race_hit_rate_pct": 48.38,
+            "tickets": 3324,
+            "stake_jpy": 332400,
+            "return_jpy": 183940,
+            "profit_jpy": -148460,
+            "roi_pct": 55.34,
             "average_tickets_per_race": 12.0
           }
         },
         "1.00": {
           "3": {
-            "races": 273,
-            "hit_races": 48,
-            "race_hit_rate_pct": 17.58,
-            "tickets": 819,
-            "stake_jpy": 81900,
-            "return_jpy": 47280,
-            "profit_jpy": -34620,
-            "roi_pct": 57.73,
+            "races": 277,
+            "hit_races": 47,
+            "race_hit_rate_pct": 16.97,
+            "tickets": 831,
+            "stake_jpy": 83100,
+            "return_jpy": 36180,
+            "profit_jpy": -46920,
+            "roi_pct": 43.54,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 273,
-            "hit_races": 86,
-            "race_hit_rate_pct": 31.5,
-            "tickets": 1638,
-            "stake_jpy": 163800,
-            "return_jpy": 115090,
-            "profit_jpy": -48710,
-            "roi_pct": 70.26,
+            "races": 277,
+            "hit_races": 90,
+            "race_hit_rate_pct": 32.49,
+            "tickets": 1662,
+            "stake_jpy": 166200,
+            "return_jpy": 111820,
+            "profit_jpy": -54380,
+            "roi_pct": 67.28,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 273,
-            "hit_races": 102,
-            "race_hit_rate_pct": 37.36,
-            "tickets": 2457,
-            "stake_jpy": 245700,
-            "return_jpy": 149660,
-            "profit_jpy": -96040,
-            "roi_pct": 60.91,
+            "races": 277,
+            "hit_races": 107,
+            "race_hit_rate_pct": 38.63,
+            "tickets": 2493,
+            "stake_jpy": 249300,
+            "return_jpy": 144300,
+            "profit_jpy": -105000,
+            "roi_pct": 57.88,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 273,
-            "hit_races": 130,
-            "race_hit_rate_pct": 47.62,
-            "tickets": 3276,
-            "stake_jpy": 327600,
-            "return_jpy": 227340,
-            "profit_jpy": -100260,
-            "roi_pct": 69.4,
+            "races": 277,
+            "hit_races": 137,
+            "race_hit_rate_pct": 49.46,
+            "tickets": 3324,
+            "stake_jpy": 332400,
+            "return_jpy": 220070,
+            "profit_jpy": -112330,
+            "roi_pct": 66.21,
             "average_tickets_per_race": 12.0
           }
         }
@@ -7804,139 +7997,139 @@
       "candidate_combo_strategies": {
         "probability": {
           "3": {
-            "races": 273,
-            "hit_races": 44,
-            "race_hit_rate_pct": 16.12,
-            "tickets": 819,
-            "stake_jpy": 81900,
-            "return_jpy": 45800,
-            "profit_jpy": -36100,
-            "roi_pct": 55.92,
+            "races": 277,
+            "hit_races": 48,
+            "race_hit_rate_pct": 17.33,
+            "tickets": 831,
+            "stake_jpy": 83100,
+            "return_jpy": 67090,
+            "profit_jpy": -16010,
+            "roi_pct": 80.73,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 273,
-            "hit_races": 73,
-            "race_hit_rate_pct": 26.74,
-            "tickets": 1638,
-            "stake_jpy": 163800,
-            "return_jpy": 93850,
-            "profit_jpy": -69950,
-            "roi_pct": 57.3,
+            "races": 277,
+            "hit_races": 77,
+            "race_hit_rate_pct": 27.8,
+            "tickets": 1662,
+            "stake_jpy": 166200,
+            "return_jpy": 113500,
+            "profit_jpy": -52700,
+            "roi_pct": 68.29,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 273,
-            "hit_races": 85,
-            "race_hit_rate_pct": 31.14,
-            "tickets": 2457,
-            "stake_jpy": 245700,
-            "return_jpy": 128670,
-            "profit_jpy": -117030,
-            "roi_pct": 52.37,
+            "races": 277,
+            "hit_races": 93,
+            "race_hit_rate_pct": 33.57,
+            "tickets": 2493,
+            "stake_jpy": 249300,
+            "return_jpy": 152830,
+            "profit_jpy": -96470,
+            "roi_pct": 61.3,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 273,
-            "hit_races": 113,
-            "race_hit_rate_pct": 41.39,
-            "tickets": 3276,
-            "stake_jpy": 327600,
-            "return_jpy": 233180,
-            "profit_jpy": -94420,
-            "roi_pct": 71.18,
+            "races": 277,
+            "hit_races": 117,
+            "race_hit_rate_pct": 42.24,
+            "tickets": 3324,
+            "stake_jpy": 332400,
+            "return_jpy": 243230,
+            "profit_jpy": -89170,
+            "roi_pct": 73.17,
             "average_tickets_per_race": 12.0
           }
         },
         "expected_value": {
           "3": {
-            "races": 273,
-            "hit_races": 4,
-            "race_hit_rate_pct": 1.47,
-            "tickets": 819,
-            "stake_jpy": 81900,
-            "return_jpy": 38400,
-            "profit_jpy": -43500,
-            "roi_pct": 46.89,
+            "races": 277,
+            "hit_races": 1,
+            "race_hit_rate_pct": 0.36,
+            "tickets": 831,
+            "stake_jpy": 83100,
+            "return_jpy": 10420,
+            "profit_jpy": -72680,
+            "roi_pct": 12.54,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 273,
-            "hit_races": 8,
-            "race_hit_rate_pct": 2.93,
-            "tickets": 1638,
-            "stake_jpy": 163800,
-            "return_jpy": 59190,
-            "profit_jpy": -104610,
-            "roi_pct": 36.14,
+            "races": 277,
+            "hit_races": 5,
+            "race_hit_rate_pct": 1.81,
+            "tickets": 1662,
+            "stake_jpy": 166200,
+            "return_jpy": 31200,
+            "profit_jpy": -135000,
+            "roi_pct": 18.77,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 273,
-            "hit_races": 11,
-            "race_hit_rate_pct": 4.03,
-            "tickets": 2457,
-            "stake_jpy": 245700,
-            "return_jpy": 81420,
-            "profit_jpy": -164280,
-            "roi_pct": 33.14,
+            "races": 277,
+            "hit_races": 8,
+            "race_hit_rate_pct": 2.89,
+            "tickets": 2493,
+            "stake_jpy": 249300,
+            "return_jpy": 53430,
+            "profit_jpy": -195870,
+            "roi_pct": 21.43,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 273,
-            "hit_races": 16,
-            "race_hit_rate_pct": 5.86,
-            "tickets": 3276,
-            "stake_jpy": 327600,
-            "return_jpy": 92650,
-            "profit_jpy": -234950,
-            "roi_pct": 28.28,
+            "races": 277,
+            "hit_races": 15,
+            "race_hit_rate_pct": 5.42,
+            "tickets": 3324,
+            "stake_jpy": 332400,
+            "return_jpy": 87940,
+            "profit_jpy": -244460,
+            "roi_pct": 26.46,
             "average_tickets_per_race": 12.0
           }
         },
         "balanced_50_50": {
           "3": {
-            "races": 273,
-            "hit_races": 10,
-            "race_hit_rate_pct": 3.66,
-            "tickets": 819,
-            "stake_jpy": 81900,
-            "return_jpy": 30920,
-            "profit_jpy": -50980,
-            "roi_pct": 37.75,
+            "races": 277,
+            "hit_races": 12,
+            "race_hit_rate_pct": 4.33,
+            "tickets": 831,
+            "stake_jpy": 83100,
+            "return_jpy": 53710,
+            "profit_jpy": -29390,
+            "roi_pct": 64.63,
             "average_tickets_per_race": 3.0
           },
           "6": {
-            "races": 273,
+            "races": 277,
             "hit_races": 21,
-            "race_hit_rate_pct": 7.69,
-            "tickets": 1638,
-            "stake_jpy": 163800,
-            "return_jpy": 119710,
-            "profit_jpy": -44090,
-            "roi_pct": 73.08,
+            "race_hit_rate_pct": 7.58,
+            "tickets": 1662,
+            "stake_jpy": 166200,
+            "return_jpy": 110640,
+            "profit_jpy": -55560,
+            "roi_pct": 66.57,
             "average_tickets_per_race": 6.0
           },
           "9": {
-            "races": 273,
-            "hit_races": 24,
-            "race_hit_rate_pct": 8.79,
-            "tickets": 2457,
-            "stake_jpy": 245700,
-            "return_jpy": 142520,
-            "profit_jpy": -103180,
-            "roi_pct": 58.01,
+            "races": 277,
+            "hit_races": 26,
+            "race_hit_rate_pct": 9.39,
+            "tickets": 2493,
+            "stake_jpy": 249300,
+            "return_jpy": 135860,
+            "profit_jpy": -113440,
+            "roi_pct": 54.5,
             "average_tickets_per_race": 9.0
           },
           "12": {
-            "races": 273,
-            "hit_races": 34,
-            "race_hit_rate_pct": 12.45,
-            "tickets": 3276,
-            "stake_jpy": 327600,
-            "return_jpy": 208190,
-            "profit_jpy": -119410,
-            "roi_pct": 63.55,
+            "races": 277,
+            "hit_races": 35,
+            "race_hit_rate_pct": 12.64,
+            "tickets": 3324,
+            "stake_jpy": 332400,
+            "return_jpy": 178040,
+            "profit_jpy": -154360,
+            "roi_pct": 53.56,
             "average_tickets_per_race": 12.0
           }
         }
@@ -7946,408 +8139,408 @@
     "ticket_limit": 12
   },
   "closest_to_post": {
-    "unique_races": 874,
-    "development_races": 601,
-    "holdout_races": 273,
+    "unique_races": 908,
+    "development_races": 631,
+    "holdout_races": 277,
     "development": {
       "model_top": {
-        "races_bet": 601,
-        "hits": 175,
-        "hit_rate_pct": 29.12,
-        "stake_jpy": 60100,
-        "return_jpy": 39390,
-        "profit_jpy": -20710,
-        "roi_pct": 65.54,
+        "races_bet": 631,
+        "hits": 184,
+        "hit_rate_pct": 29.16,
+        "stake_jpy": 63100,
+        "return_jpy": 40880,
+        "profit_jpy": -22220,
+        "roi_pct": 64.79,
         "roi_95ci": {
           "method": "race-level bootstrap percentile interval",
           "replicates": 2000,
           "roi_95ci": [
-            55.0416,
-            77.1547
+            54.1521,
+            75.4992
           ]
         }
       },
       "market_favorite": {
-        "races_bet": 601,
-        "hits": 247,
-        "hit_rate_pct": 41.1,
-        "stake_jpy": 60100,
-        "return_jpy": 49880,
-        "profit_jpy": -10220,
-        "roi_pct": 83.0,
+        "races_bet": 631,
+        "hits": 264,
+        "hit_rate_pct": 41.84,
+        "stake_jpy": 63100,
+        "return_jpy": 52580,
+        "profit_jpy": -10520,
+        "roi_pct": 83.33,
         "roi_95ci": {
           "method": "race-level bootstrap percentile interval",
           "replicates": 2000,
           "roi_95ci": [
-            73.1614,
-            92.6456
+            74.4532,
+            92.71
           ]
         }
       },
       "fixed_50_50_model_market_blend": {
-        "races_bet": 601,
-        "hits": 236,
-        "hit_rate_pct": 39.27,
-        "stake_jpy": 60100,
-        "return_jpy": 45290,
-        "profit_jpy": -14810,
-        "roi_pct": 75.36,
+        "races_bet": 631,
+        "hits": 251,
+        "hit_rate_pct": 39.78,
+        "stake_jpy": 63100,
+        "return_jpy": 47600,
+        "profit_jpy": -15500,
+        "roi_pct": 75.44,
         "roi_95ci": {
           "method": "race-level bootstrap percentile interval",
           "replicates": 2000,
           "roi_95ci": [
-            66.589,
-            84.8419
+            67.4326,
+            84.0729
           ]
         }
       },
       "blend_candidate_comparison": {
         "0.00": {
           "market_probability_weight_pct": 0.0,
-          "races": 601,
+          "races": 631,
           "top1": {
-            "races_bet": 601,
-            "hits": 175,
-            "hit_rate_pct": 29.12,
-            "stake_jpy": 60100,
-            "return_jpy": 39390,
-            "profit_jpy": -20710,
-            "roi_pct": 65.54,
+            "races_bet": 631,
+            "hits": 184,
+            "hit_rate_pct": 29.16,
+            "stake_jpy": 63100,
+            "return_jpy": 40880,
+            "profit_jpy": -22220,
+            "roi_pct": 64.79,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                55.0416,
-                77.1547
+                54.1521,
+                75.4992
               ]
             }
           },
-          "top3_coverage_hits": 379,
-          "top3_coverage_pct": 63.06
+          "top3_coverage_hits": 399,
+          "top3_coverage_pct": 63.23
         },
         "0.25": {
           "market_probability_weight_pct": 25.0,
-          "races": 601,
+          "races": 631,
           "top1": {
-            "races_bet": 601,
-            "hits": 211,
-            "hit_rate_pct": 35.11,
-            "stake_jpy": 60100,
-            "return_jpy": 40660,
-            "profit_jpy": -19440,
-            "roi_pct": 67.65,
+            "races_bet": 631,
+            "hits": 222,
+            "hit_rate_pct": 35.18,
+            "stake_jpy": 63100,
+            "return_jpy": 42480,
+            "profit_jpy": -20620,
+            "roi_pct": 67.32,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                58.9351,
-                76.5058
+                58.7956,
+                76.1965
               ]
             }
           },
-          "top3_coverage_hits": 434,
-          "top3_coverage_pct": 72.21
+          "top3_coverage_hits": 457,
+          "top3_coverage_pct": 72.42
         },
         "0.50": {
           "market_probability_weight_pct": 50.0,
-          "races": 601,
+          "races": 631,
           "top1": {
-            "races_bet": 601,
-            "hits": 236,
-            "hit_rate_pct": 39.27,
-            "stake_jpy": 60100,
-            "return_jpy": 45290,
-            "profit_jpy": -14810,
-            "roi_pct": 75.36,
+            "races_bet": 631,
+            "hits": 251,
+            "hit_rate_pct": 39.78,
+            "stake_jpy": 63100,
+            "return_jpy": 47600,
+            "profit_jpy": -15500,
+            "roi_pct": 75.44,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                66.589,
-                84.8419
+                67.4326,
+                84.0729
               ]
             }
           },
-          "top3_coverage_hits": 443,
-          "top3_coverage_pct": 73.71
+          "top3_coverage_hits": 467,
+          "top3_coverage_pct": 74.01
         },
         "0.75": {
           "market_probability_weight_pct": 75.0,
-          "races": 601,
+          "races": 631,
           "top1": {
-            "races_bet": 601,
-            "hits": 244,
-            "hit_rate_pct": 40.6,
-            "stake_jpy": 60100,
-            "return_jpy": 47640,
-            "profit_jpy": -12460,
-            "roi_pct": 79.27,
+            "races_bet": 631,
+            "hits": 260,
+            "hit_rate_pct": 41.2,
+            "stake_jpy": 63100,
+            "return_jpy": 50120,
+            "profit_jpy": -12980,
+            "roi_pct": 79.43,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                70.0832,
-                88.3195
+                71.4897,
+                87.7655
               ]
             }
           },
-          "top3_coverage_hits": 447,
-          "top3_coverage_pct": 74.38
+          "top3_coverage_hits": 472,
+          "top3_coverage_pct": 74.8
         },
         "1.00": {
           "market_probability_weight_pct": 100.0,
-          "races": 601,
+          "races": 631,
           "top1": {
-            "races_bet": 601,
-            "hits": 247,
-            "hit_rate_pct": 41.1,
-            "stake_jpy": 60100,
-            "return_jpy": 49880,
-            "profit_jpy": -10220,
-            "roi_pct": 83.0,
+            "races_bet": 631,
+            "hits": 264,
+            "hit_rate_pct": 41.84,
+            "stake_jpy": 63100,
+            "return_jpy": 52580,
+            "profit_jpy": -10520,
+            "roi_pct": 83.33,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                73.1614,
-                92.6456
+                74.4532,
+                92.71
               ]
             }
           },
-          "top3_coverage_hits": 442,
-          "top3_coverage_pct": 73.54
+          "top3_coverage_hits": 468,
+          "top3_coverage_pct": 74.17
         }
       },
       "rank_disagreement": {
         "model_ranks_5plus_above_market": {
-          "horses": 295,
-          "races": 233,
+          "horses": 312,
+          "races": 248,
           "winners": 17,
-          "horse_level_win_rate_pct": 5.76
+          "horse_level_win_rate_pct": 5.45
         },
         "market_ranks_5plus_above_model": {
-          "horses": 390,
-          "races": 302,
-          "winners": 40,
-          "horse_level_win_rate_pct": 10.26
+          "horses": 408,
+          "races": 317,
+          "winners": 41,
+          "horse_level_win_rate_pct": 10.05
         }
       },
       "value_rule": {
-        "races_bet": 600,
-        "hits": 21,
-        "hit_rate_pct": 3.5,
-        "stake_jpy": 60000,
-        "return_jpy": 31090,
-        "profit_jpy": -28910,
-        "roi_pct": 51.82,
+        "races_bet": 630,
+        "hits": 22,
+        "hit_rate_pct": 3.49,
+        "stake_jpy": 63000,
+        "return_jpy": 37770,
+        "profit_jpy": -25230,
+        "roi_pct": 59.95,
         "roi_95ci": {
           "method": "race-level bootstrap percentile interval",
           "replicates": 2000,
           "roi_95ci": [
-            23.95,
-            87.5167
+            26.9365,
+            100.7302
           ]
         }
       },
-      "skip_rate_pct": 0.17
+      "skip_rate_pct": 0.16
     },
     "holdout": {
       "model_top": {
-        "races_bet": 273,
-        "hits": 83,
-        "hit_rate_pct": 30.4,
-        "stake_jpy": 27300,
-        "return_jpy": 18290,
-        "profit_jpy": -9010,
-        "roi_pct": 67.0,
+        "races_bet": 277,
+        "hits": 82,
+        "hit_rate_pct": 29.6,
+        "stake_jpy": 27700,
+        "return_jpy": 18370,
+        "profit_jpy": -9330,
+        "roi_pct": 66.32,
         "roi_95ci": {
           "method": "race-level bootstrap percentile interval",
           "replicates": 2000,
           "roi_95ci": [
-            51.6484,
-            84.4322
+            50.1083,
+            83.8267
           ]
         }
       },
       "market_favorite": {
-        "races_bet": 273,
-        "hits": 122,
-        "hit_rate_pct": 44.69,
-        "stake_jpy": 27300,
-        "return_jpy": 26740,
-        "profit_jpy": -560,
-        "roi_pct": 97.95,
+        "races_bet": 277,
+        "hits": 118,
+        "hit_rate_pct": 42.6,
+        "stake_jpy": 27700,
+        "return_jpy": 26200,
+        "profit_jpy": -1500,
+        "roi_pct": 94.58,
         "roi_95ci": {
           "method": "race-level bootstrap percentile interval",
           "replicates": 2000,
           "roi_95ci": [
-            75.1648,
-            125.7509
+            71.6606,
+            121.4801
           ]
         }
       },
       "fixed_50_50_model_market_blend": {
-        "races_bet": 273,
-        "hits": 113,
-        "hit_rate_pct": 41.39,
-        "stake_jpy": 27300,
-        "return_jpy": 19760,
-        "profit_jpy": -7540,
-        "roi_pct": 72.38,
+        "races_bet": 277,
+        "hits": 109,
+        "hit_rate_pct": 39.35,
+        "stake_jpy": 27700,
+        "return_jpy": 19040,
+        "profit_jpy": -8660,
+        "roi_pct": 68.74,
         "roi_95ci": {
           "method": "race-level bootstrap percentile interval",
           "replicates": 2000,
           "roi_95ci": [
-            60.1099,
-            85.0916
+            56.6426,
+            80.722
           ]
         }
       },
       "blend_candidate_comparison": {
         "0.00": {
           "market_probability_weight_pct": 0.0,
-          "races": 273,
+          "races": 277,
           "top1": {
-            "races_bet": 273,
-            "hits": 83,
-            "hit_rate_pct": 30.4,
-            "stake_jpy": 27300,
-            "return_jpy": 18290,
-            "profit_jpy": -9010,
-            "roi_pct": 67.0,
+            "races_bet": 277,
+            "hits": 82,
+            "hit_rate_pct": 29.6,
+            "stake_jpy": 27700,
+            "return_jpy": 18370,
+            "profit_jpy": -9330,
+            "roi_pct": 66.32,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                51.6484,
-                84.4322
+                50.1083,
+                83.8267
               ]
             }
           },
-          "top3_coverage_hits": 163,
-          "top3_coverage_pct": 59.71
+          "top3_coverage_hits": 164,
+          "top3_coverage_pct": 59.21
         },
         "0.25": {
           "market_probability_weight_pct": 25.0,
-          "races": 273,
+          "races": 277,
           "top1": {
-            "races_bet": 273,
-            "hits": 99,
-            "hit_rate_pct": 36.26,
-            "stake_jpy": 27300,
-            "return_jpy": 18870,
-            "profit_jpy": -8430,
-            "roi_pct": 69.12,
+            "races_bet": 277,
+            "hits": 98,
+            "hit_rate_pct": 35.38,
+            "stake_jpy": 27700,
+            "return_jpy": 18530,
+            "profit_jpy": -9170,
+            "roi_pct": 66.9,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                55.2747,
-                83.4432
+                53.1408,
+                79.8195
               ]
             }
           },
           "top3_coverage_hits": 186,
-          "top3_coverage_pct": 68.13
+          "top3_coverage_pct": 67.15
         },
         "0.50": {
           "market_probability_weight_pct": 50.0,
-          "races": 273,
+          "races": 277,
           "top1": {
-            "races_bet": 273,
-            "hits": 113,
-            "hit_rate_pct": 41.39,
-            "stake_jpy": 27300,
-            "return_jpy": 19760,
-            "profit_jpy": -7540,
-            "roi_pct": 72.38,
+            "races_bet": 277,
+            "hits": 109,
+            "hit_rate_pct": 39.35,
+            "stake_jpy": 27700,
+            "return_jpy": 19040,
+            "profit_jpy": -8660,
+            "roi_pct": 68.74,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                60.1099,
-                85.0916
+                56.6426,
+                80.722
               ]
             }
           },
           "top3_coverage_hits": 196,
-          "top3_coverage_pct": 71.79
+          "top3_coverage_pct": 70.76
         },
         "0.75": {
           "market_probability_weight_pct": 75.0,
-          "races": 273,
+          "races": 277,
           "top1": {
-            "races_bet": 273,
-            "hits": 117,
-            "hit_rate_pct": 42.86,
-            "stake_jpy": 27300,
-            "return_jpy": 23210,
-            "profit_jpy": -4090,
-            "roi_pct": 85.02,
+            "races_bet": 277,
+            "hits": 113,
+            "hit_rate_pct": 40.79,
+            "stake_jpy": 27700,
+            "return_jpy": 22560,
+            "profit_jpy": -5140,
+            "roi_pct": 81.44,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                67.2161,
-                104.9084
+                63.7545,
+                100.3249
               ]
             }
           },
-          "top3_coverage_hits": 201,
-          "top3_coverage_pct": 73.63
+          "top3_coverage_hits": 202,
+          "top3_coverage_pct": 72.92
         },
         "1.00": {
           "market_probability_weight_pct": 100.0,
-          "races": 273,
+          "races": 277,
           "top1": {
-            "races_bet": 273,
-            "hits": 122,
-            "hit_rate_pct": 44.69,
-            "stake_jpy": 27300,
-            "return_jpy": 26740,
-            "profit_jpy": -560,
-            "roi_pct": 97.95,
+            "races_bet": 277,
+            "hits": 118,
+            "hit_rate_pct": 42.6,
+            "stake_jpy": 27700,
+            "return_jpy": 26200,
+            "profit_jpy": -1500,
+            "roi_pct": 94.58,
             "roi_95ci": {
               "method": "race-level bootstrap percentile interval",
               "replicates": 2000,
               "roi_95ci": [
-                75.1648,
-                125.7509
+                71.6606,
+                121.4801
               ]
             }
           },
-          "top3_coverage_hits": 208,
-          "top3_coverage_pct": 76.19
+          "top3_coverage_hits": 205,
+          "top3_coverage_pct": 74.01
         }
       },
       "rank_disagreement": {
         "model_ranks_5plus_above_market": {
-          "horses": 152,
+          "horses": 154,
           "races": 123,
-          "winners": 1,
-          "horse_level_win_rate_pct": 0.66
+          "winners": 2,
+          "horse_level_win_rate_pct": 1.3
         },
         "market_ranks_5plus_above_model": {
-          "horses": 181,
-          "races": 133,
-          "winners": 21,
-          "horse_level_win_rate_pct": 11.6
+          "horses": 182,
+          "races": 134,
+          "winners": 27,
+          "horse_level_win_rate_pct": 14.84
         }
       },
       "value_rule": {
-        "races_bet": 273,
+        "races_bet": 277,
         "hits": 6,
-        "hit_rate_pct": 2.2,
-        "stake_jpy": 27300,
-        "return_jpy": 27590,
-        "profit_jpy": 290,
-        "roi_pct": 101.06,
+        "hit_rate_pct": 2.17,
+        "stake_jpy": 27700,
+        "return_jpy": 23690,
+        "profit_jpy": -4010,
+        "roi_pct": 85.52,
         "roi_95ci": {
           "method": "race-level bootstrap percentile interval",
           "replicates": 2000,
           "roi_95ci": [
-            9.0476,
-            225.9707
+            11.6968,
+            186.4982
           ]
         }
       },
