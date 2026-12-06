@@ -1,18 +1,13 @@
 {
-  "generated_at": "2026-11-29T20:36:56.761783+00:00",
+  "generated_at": "2026-12-06T20:35:36.290392+00:00",
   "feature": "G1_probability_calibration",
   "status": "G1_improved_on_untouched_holdout",
   "model_scope": "Existing chronological C-model scores; E model and live model code are unchanged.",
   "evaluation_period_start": "2026-03-01",
-  "evaluation_period_end": "2026-10-31",
-  "eligible_races": 10769,
-  "eligible_dates": 245,
+  "evaluation_period_end": "2026-11-30",
+  "eligible_races": 12090,
+  "eligible_dates": 275,
   "official_archive_months": [
-    {
-      "month": "2022-11",
-      "bytes": 1232537,
-      "parsed_cache": "miss"
-    },
     {
       "month": "2022-12",
       "bytes": 1243445,
@@ -247,6 +242,11 @@
       "month": "2026-10",
       "bytes": 1420092,
       "parsed_cache": "miss"
+    },
+    {
+      "month": "2026-11",
+      "bytes": 1341352,
+      "parsed_cache": "miss"
     }
   ],
   "base_training": "Chronological NAR history before each target race; same-day outcomes are committed only after all races on that date are scored.",
@@ -259,66 +259,66 @@
   "profitable_claim": false,
   "development_period": [
     "2026-03-01",
-    "2026-08-18"
+    "2026-09-08"
   ],
   "holdout_period": [
-    "2026-08-19",
-    "2026-10-31"
+    "2026-09-09",
+    "2026-11-30"
   ],
-  "development_races": 7418,
-  "holdout_races": 3351,
+  "development_races": 8352,
+  "holdout_races": 3738,
   "selected_temperature": 0.105,
   "temperature_search": "0.02 to 0.50 inclusive, step 0.005; minimum development winner-mass log loss.",
   "development_metrics": {
     "baseline": {
-      "races": 7418,
+      "races": 8352,
       "temperature": 0.18,
-      "log_loss": 2.02375,
-      "brier": 0.83371,
-      "top1_accuracy": 29.48,
-      "ece": 0.09006,
+      "log_loss": 2.02569,
+      "brier": 0.83396,
+      "top1_accuracy": 29.56,
+      "ece": 0.0912,
       "confidence_buckets": [
         {
           "range": "0-10%",
-          "races": 12,
-          "mean_confidence_pct": 9.44,
-          "hit_rate_pct": 25.0,
-          "calibration_gap_pp": 15.56
+          "races": 15,
+          "mean_confidence_pct": 9.49,
+          "hit_rate_pct": 20.0,
+          "calibration_gap_pp": 10.51
         },
         {
           "range": "10-20%",
-          "races": 4020,
-          "mean_confidence_pct": 16.54,
-          "hit_rate_pct": 22.19,
-          "calibration_gap_pp": 5.65
+          "races": 4575,
+          "mean_confidence_pct": 16.56,
+          "hit_rate_pct": 22.32,
+          "calibration_gap_pp": 5.76
         },
         {
           "range": "20-30%",
-          "races": 2916,
-          "mean_confidence_pct": 23.68,
-          "hit_rate_pct": 36.04,
-          "calibration_gap_pp": 12.36
+          "races": 3240,
+          "mean_confidence_pct": 23.71,
+          "hit_rate_pct": 36.17,
+          "calibration_gap_pp": 12.47
         },
         {
           "range": "30-40%",
-          "races": 418,
-          "mean_confidence_pct": 33.3,
-          "hit_rate_pct": 50.72,
-          "calibration_gap_pp": 17.42
+          "races": 465,
+          "mean_confidence_pct": 33.32,
+          "hit_rate_pct": 51.4,
+          "calibration_gap_pp": 18.08
         },
         {
           "range": "40-50%",
-          "races": 48,
-          "mean_confidence_pct": 43.43,
-          "hit_rate_pct": 54.17,
-          "calibration_gap_pp": 10.74
+          "races": 53,
+          "mean_confidence_pct": 43.39,
+          "hit_rate_pct": 58.49,
+          "calibration_gap_pp": 15.1
         },
         {
           "range": "50-60%",
           "races": 3,
-          "mean_confidence_pct": 53.86,
+          "mean_confidence_pct": 53.83,
           "hit_rate_pct": 66.67,
-          "calibration_gap_pp": 12.81
+          "calibration_gap_pp": 12.84
         },
         {
           "range": "60-70%",
@@ -330,9 +330,9 @@
         {
           "range": "70-80%",
           "races": 1,
-          "mean_confidence_pct": 71.95,
+          "mean_confidence_pct": 72.0,
           "hit_rate_pct": 100.0,
-          "calibration_gap_pp": 28.05
+          "calibration_gap_pp": 28.0
         },
         {
           "range": "80-90%",
@@ -351,68 +351,68 @@
       ]
     },
     "G1_calibrated": {
-      "races": 7418,
+      "races": 8352,
       "temperature": 0.105,
-      "log_loss": 1.97672,
-      "brier": 0.81954,
-      "top1_accuracy": 29.48,
-      "ece": 0.00752,
+      "log_loss": 1.97914,
+      "brier": 0.81964,
+      "top1_accuracy": 29.56,
+      "ece": 0.00794,
       "confidence_buckets": [
         {
           "range": "0-10%",
           "races": 3,
-          "mean_confidence_pct": 9.75,
+          "mean_confidence_pct": 9.74,
           "hit_rate_pct": 33.33,
-          "calibration_gap_pp": 23.59
+          "calibration_gap_pp": 23.6
         },
         {
           "range": "10-20%",
-          "races": 1233,
-          "mean_confidence_pct": 17.19,
-          "hit_rate_pct": 15.9,
-          "calibration_gap_pp": -1.3
+          "races": 1387,
+          "mean_confidence_pct": 17.2,
+          "hit_rate_pct": 15.93,
+          "calibration_gap_pp": -1.27
         },
         {
           "range": "20-30%",
-          "races": 3274,
+          "races": 3732,
           "mean_confidence_pct": 24.9,
-          "hit_rate_pct": 25.23,
-          "calibration_gap_pp": 0.33
+          "hit_rate_pct": 25.48,
+          "calibration_gap_pp": 0.59
         },
         {
           "range": "30-40%",
-          "races": 1858,
-          "mean_confidence_pct": 34.29,
-          "hit_rate_pct": 35.09,
-          "calibration_gap_pp": 0.81
+          "races": 2045,
+          "mean_confidence_pct": 34.27,
+          "hit_rate_pct": 34.52,
+          "calibration_gap_pp": 0.25
         },
         {
           "range": "40-50%",
-          "races": 715,
-          "mean_confidence_pct": 44.22,
-          "hit_rate_pct": 45.03,
-          "calibration_gap_pp": 0.82
+          "races": 811,
+          "mean_confidence_pct": 44.18,
+          "hit_rate_pct": 45.87,
+          "calibration_gap_pp": 1.69
         },
         {
           "range": "50-60%",
-          "races": 249,
-          "mean_confidence_pct": 54.39,
-          "hit_rate_pct": 55.42,
-          "calibration_gap_pp": 1.03
+          "races": 279,
+          "mean_confidence_pct": 54.27,
+          "hit_rate_pct": 56.27,
+          "calibration_gap_pp": 2.0
         },
         {
           "range": "60-70%",
-          "races": 70,
-          "mean_confidence_pct": 63.76,
-          "hit_rate_pct": 58.57,
-          "calibration_gap_pp": -5.19
+          "races": 77,
+          "mean_confidence_pct": 63.8,
+          "hit_rate_pct": 62.34,
+          "calibration_gap_pp": -1.46
         },
         {
           "range": "70-80%",
-          "races": 15,
-          "mean_confidence_pct": 73.94,
-          "hit_rate_pct": 66.67,
-          "calibration_gap_pp": -7.27
+          "races": 17,
+          "mean_confidence_pct": 73.96,
+          "hit_rate_pct": 70.59,
+          "calibration_gap_pp": -3.37
         },
         {
           "range": "80-90%",
@@ -424,63 +424,63 @@
         {
           "range": "90-100%",
           "races": 1,
-          "mean_confidence_pct": 93.07,
+          "mean_confidence_pct": 93.1,
           "hit_rate_pct": 100.0,
-          "calibration_gap_pp": 6.93
+          "calibration_gap_pp": 6.9
         }
       ]
     }
   },
   "holdout_metrics": {
     "baseline": {
-      "races": 3351,
+      "races": 3738,
       "temperature": 0.18,
-      "log_loss": 2.04414,
-      "brier": 0.83639,
-      "top1_accuracy": 29.9,
-      "ece": 0.09908,
+      "log_loss": 2.03942,
+      "brier": 0.83487,
+      "top1_accuracy": 29.86,
+      "ece": 0.09859,
       "confidence_buckets": [
         {
           "range": "0-10%",
-          "races": 7,
-          "mean_confidence_pct": 9.68,
-          "hit_rate_pct": 14.29,
-          "calibration_gap_pp": 4.61
+          "races": 4,
+          "mean_confidence_pct": 9.69,
+          "hit_rate_pct": 25.0,
+          "calibration_gap_pp": 15.31
         },
         {
           "range": "10-20%",
-          "races": 1971,
-          "mean_confidence_pct": 16.55,
-          "hit_rate_pct": 23.03,
-          "calibration_gap_pp": 6.49
+          "races": 2159,
+          "mean_confidence_pct": 16.56,
+          "hit_rate_pct": 22.33,
+          "calibration_gap_pp": 5.77
         },
         {
           "range": "20-30%",
-          "races": 1195,
-          "mean_confidence_pct": 23.63,
-          "hit_rate_pct": 36.65,
-          "calibration_gap_pp": 13.02
+          "races": 1390,
+          "mean_confidence_pct": 23.5,
+          "hit_rate_pct": 37.63,
+          "calibration_gap_pp": 14.13
         },
         {
           "range": "30-40%",
-          "races": 162,
-          "mean_confidence_pct": 33.25,
-          "hit_rate_pct": 59.88,
-          "calibration_gap_pp": 26.62
+          "races": 171,
+          "mean_confidence_pct": 33.28,
+          "hit_rate_pct": 58.48,
+          "calibration_gap_pp": 25.2
         },
         {
           "range": "40-50%",
-          "races": 15,
-          "mean_confidence_pct": 42.82,
-          "hit_rate_pct": 73.33,
-          "calibration_gap_pp": 30.51
+          "races": 13,
+          "mean_confidence_pct": 42.94,
+          "hit_rate_pct": 69.23,
+          "calibration_gap_pp": 26.29
         },
         {
           "range": "50-60%",
           "races": 1,
-          "mean_confidence_pct": 50.28,
+          "mean_confidence_pct": 50.08,
           "hit_rate_pct": 100.0,
-          "calibration_gap_pp": 49.72
+          "calibration_gap_pp": 49.92
         },
         {
           "range": "60-70%",
@@ -513,68 +513,68 @@
       ]
     },
     "G1_calibrated": {
-      "races": 3351,
+      "races": 3738,
       "temperature": 0.105,
-      "log_loss": 1.99389,
-      "brier": 0.81959,
-      "top1_accuracy": 29.9,
-      "ece": 0.01721,
+      "log_loss": 1.97881,
+      "brier": 0.81598,
+      "top1_accuracy": 29.86,
+      "ece": 0.01927,
       "confidence_buckets": [
         {
           "range": "0-10%",
           "races": 1,
-          "mean_confidence_pct": 9.99,
+          "mean_confidence_pct": 9.98,
           "hit_rate_pct": 0.0,
-          "calibration_gap_pp": -9.99
+          "calibration_gap_pp": -9.98
         },
         {
           "range": "10-20%",
-          "races": 590,
-          "mean_confidence_pct": 17.44,
-          "hit_rate_pct": 16.44,
-          "calibration_gap_pp": -1.0
+          "races": 633,
+          "mean_confidence_pct": 17.56,
+          "hit_rate_pct": 15.64,
+          "calibration_gap_pp": -1.92
         },
         {
           "range": "20-30%",
-          "races": 1579,
-          "mean_confidence_pct": 24.89,
-          "hit_rate_pct": 25.9,
-          "calibration_gap_pp": 1.01
+          "races": 1733,
+          "mean_confidence_pct": 24.96,
+          "hit_rate_pct": 24.75,
+          "calibration_gap_pp": -0.2
         },
         {
           "range": "30-40%",
-          "races": 767,
+          "races": 905,
           "mean_confidence_pct": 34.44,
-          "hit_rate_pct": 34.94,
-          "calibration_gap_pp": 0.5
+          "hit_rate_pct": 37.35,
+          "calibration_gap_pp": 2.91
         },
         {
           "range": "40-50%",
-          "races": 296,
-          "mean_confidence_pct": 44.21,
-          "hit_rate_pct": 52.36,
-          "calibration_gap_pp": 8.15
+          "races": 332,
+          "mean_confidence_pct": 44.15,
+          "hit_rate_pct": 50.9,
+          "calibration_gap_pp": 6.75
         },
         {
           "range": "50-60%",
-          "races": 89,
-          "mean_confidence_pct": 54.29,
-          "hit_rate_pct": 55.06,
-          "calibration_gap_pp": 0.77
+          "races": 102,
+          "mean_confidence_pct": 54.28,
+          "hit_rate_pct": 55.88,
+          "calibration_gap_pp": 1.6
         },
         {
           "range": "60-70%",
-          "races": 25,
-          "mean_confidence_pct": 63.55,
-          "hit_rate_pct": 88.0,
-          "calibration_gap_pp": 24.45
+          "races": 29,
+          "mean_confidence_pct": 62.9,
+          "hit_rate_pct": 79.31,
+          "calibration_gap_pp": 16.41
         },
         {
           "range": "70-80%",
-          "races": 4,
-          "mean_confidence_pct": 73.87,
-          "hit_rate_pct": 50.0,
-          "calibration_gap_pp": -23.87
+          "races": 3,
+          "mean_confidence_pct": 72.53,
+          "hit_rate_pct": 33.33,
+          "calibration_gap_pp": -39.2
         },
         {
           "range": "80-90%",
@@ -596,23 +596,23 @@
       "method": "paired race-level bootstrap; calibrated minus baseline; lower is better",
       "replicates": 2000,
       "log_loss_delta_95ci": [
-        -0.06148,
-        -0.04025
+        -0.0707,
+        -0.05094
       ],
       "brier_delta_95ci": [
-        -0.02043,
-        -0.01329
+        -0.0222,
+        -0.01572
       ],
       "ece_delta_95ci": [
-        -0.08612,
-        -0.0616
+        -0.08748,
+        -0.05775
       ]
     }
   },
   "holdout_changes": {
-    "log_loss_delta": -0.05025,
-    "brier_delta": -0.0168,
-    "ece_delta": -0.08187,
+    "log_loss_delta": -0.06061,
+    "brier_delta": -0.01889,
+    "ece_delta": -0.07932,
     "top1_accuracy_delta_percentage_points": 0.0
   },
   "interpretation": "G1 passes this experiment only when the untouched holdout has at least 100 races, both log-loss and Brier 95% delta upper bounds are below zero, and ECE does not show a statistically clear deterioration. This is not evidence of profitable betting or live pre-off performance.",
