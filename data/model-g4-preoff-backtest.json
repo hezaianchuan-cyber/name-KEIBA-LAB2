@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T09:00:52.596057+00:00",
+  "generated_at": "2026-12-14T09:26:00.396822+00:00",
   "performance": {
     "stage_seconds": {
       "g1_load_seconds": 0.0,
-      "official_outcomes_load_seconds": 5.258,
-      "snapshots_load_and_supabase_join_seconds": 19.407,
-      "snapshot_outcome_evaluation_seconds": 22.534,
-      "report_aggregation_seconds": 4.193,
-      "total_seconds_before_write": 31.985
+      "official_outcomes_load_seconds": 11.736,
+      "snapshots_load_and_supabase_join_seconds": 19.785,
+      "snapshot_outcome_evaluation_seconds": 23.043,
+      "report_aggregation_seconds": 4.237,
+      "total_seconds_before_write": 39.016
     },
-    "total_seconds": 31.985,
+    "total_seconds": 39.016,
     "optimization": "bisect_right latest-prior model lookup plus single-worker per-day odds retrieval with 20-row JSONB pages and GitHub-archive-primary model snapshots; outputs and selection rules unchanged"
   },
   "feature": "G4_real_preoff_odds_evaluation",
@@ -7030,8 +7030,8 @@
     "thresholds": "Fixed before G4 evaluation; no tuning on holdout."
   },
   "diagnostics": {
-    "files": 39,
-    "lines": 1230,
+    "files": 40,
+    "lines": 1235,
     "invalid_json": 0,
     "outside_window": 0,
     "missing_predictions": 0,
@@ -7041,7 +7041,7 @@
     "valid_snapshots": 1224,
     "supabase_query_rows": 0,
     "supabase_snapshots_joined": 0,
-    "supabase_model_races": 1057,
+    "supabase_model_races": 1062,
     "supabase_race_key_matches": 0,
     "supabase_no_prior_model": 0,
     "supabase_model_too_old": 0,
@@ -7085,7 +7085,8 @@
       "20261209",
       "20261210",
       "20261211",
-      "20261212"
+      "20261212",
+      "20261214"
     ],
     "supabase_model_key_samples": [
       "佐賀|20261107|1",
@@ -7119,17 +7120,17 @@
     "supabase_common_venues": [],
     "model_snapshot_table_rows": 0,
     "model_snapshot_table_status": "skipped_github_archive_primary",
-    "github_model_snapshot_rows": 1230,
-    "github_model_snapshot_races": 1057,
+    "github_model_snapshot_rows": 1235,
+    "github_model_snapshot_races": 1062,
     "supabase_model_snapshot_rows": 0,
     "supabase_model_snapshot_races": 0,
-    "github_fallback_only_races": 1057,
-    "merged_model_snapshot_rows": 1230,
-    "supabase_odds_days_requested": 40,
+    "github_fallback_only_races": 1062,
+    "merged_model_snapshot_rows": 1235,
+    "supabase_odds_days_requested": 42,
     "supabase_odds_fetch_parallelism": 1,
     "supabase_status": "unavailable",
     "supabase_error": "<urlopen error [Errno -2] Name or service not known>",
-    "snapshots_from_github_five_minute": 1230,
+    "snapshots_from_github_five_minute": 1235,
     "snapshots_from_supabase_one_minute": 0,
     "supabase_result_rows": 0,
     "supabase_result_dates": [
@@ -7171,12 +7172,15 @@
       "20261209",
       "20261210",
       "20261211",
-      "20261212"
+      "20261212",
+      "20261214"
     ],
-    "supabase_result_errors": [],
-    "official_outcome_races": 5323,
+    "supabase_result_errors": [
+      "2026-12-14: <urlopen error [Errno -2] Name or service not known>"
+    ],
+    "official_outcome_races": 5338,
     "snapshots_with_official_result": 1230,
-    "snapshots_missing_official_result": 0,
+    "snapshots_missing_official_result": 5,
     "recalibrated_with_g1_temperature": 1224,
     "insufficient_odds_coverage": 6
   },
